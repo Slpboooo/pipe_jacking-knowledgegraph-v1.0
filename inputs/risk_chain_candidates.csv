@@ -1,0 +1,13 @@
+chain_id,head_entity,suggested_relation,tail_entity,next_relation,next_tail,evidence_text,source_file,priority,confidence,candidate_status,risk_category,review_status
+RC-001,粉砂层,诱发风险,涌水涌砂,采用措施,注浆加固+降水,粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理,V4.0模拟数据,P1,HIGH,CANDIDATE,地层风险,PENDING
+RC-002,高水位,诱发风险,涌水涌砂,采用措施,降水+应急排水,地下水位较高区域施工存在涌水涌砂风险,V4.0模拟数据,P1,HIGH,CANDIDATE,水文风险,PENDING
+RC-003,顶管施工,诱发风险,地表沉降,监测指标,沉降报警值,顶管施工会引起地表沉降，需进行沉降监测,V4.0模拟数据,P1,HIGH,CANDIDATE,施工风险,PENDING
+RC-004,顶管穿越,诱发风险,管线变形,监测指标,位移监测,顶管穿越管线附近存在管线变形风险,V4.0模拟数据,P1,HIGH,CANDIDATE,管线风险,PENDING
+RC-005,顶管穿越,诱发风险,建筑物沉降,监测指标,沉降观测点,顶管穿越建筑物附近存在建筑物沉降风险,V4.0模拟数据,P1,HIGH,CANDIDATE,环境风险,PENDING
+RC-006,顶管穿越河道,存在风险,坍塌冒顶,采用措施,超前支护+注浆加固,顶管上部河道存在坍塌冒顶风险,东风一级干渠专项施工方案,P1,HIGH,CANDIDATE,河道风险,PENDING
+RC-007,工作井深基坑,诱发风险,支护结构破坏,采用措施,加强监测+动态调整,过大的变形将造成支护结构的破坏,基坑专项施工方案,P1,HIGH,CANDIDATE,工作井风险,PENDING
+RC-008,注浆不足,诱发风险,地面沉降,采用措施,补充注浆,注浆不足可能导致地面沉降,V4.0模拟数据,P2,MEDIUM,CANDIDATE,施工风险,PENDING
+RC-009,泥水压力异常,诱发风险,工作面失稳,采用措施,调整泥水压力,泥水压力异常可能导致工作面失稳,V4.0模拟数据,P1,HIGH,CANDIDATE,施工风险,PENDING
+RC-010,顶进偏差,诱发风险,管道变形,采用措施,导向纠偏,顶进偏差可能导致管道变形,V4.0模拟数据,P2,MEDIUM,CANDIDATE,施工风险,PENDING
+RC-011,监测超限,诱发风险,沉降报警,采用措施,停工+方案调整,监测数据达到监测报警值的累计值,基坑专项施工方案,P1,HIGH,CANDIDATE,监测风险,PENDING
+RC-012,邻近建筑,诱发风险,不均匀沉降,监测指标,沉降观测+裂缝监测,邻近建筑突发较大沉降、不均匀沉降或出现严重开裂,顶管专项施工方案,P1,HIGH,CANDIDATE,环境风险,PENDING

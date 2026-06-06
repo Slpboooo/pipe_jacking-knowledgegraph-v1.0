@@ -1,0 +1,30 @@
+candidate_id,source_entity,suggested_standard_entity,candidate_type,reason,confidence,source_degree,target_degree,sample_relations,action_suggestion,review_status
+EN-001,工作坑,工作井,SYNONYM,同义词：工作坑 与 工作井 语义相同，应统一命名,HIGH,2,6,,人工审核后可合并到标准实体,PENDING
+EN-002,顶进井,工作井,SYNONYM,同义词：顶进井 与 工作井 语义相同，应统一命名,HIGH,2,6,,人工审核后可合并到标准实体,PENDING
+EN-003,接收坑,接收井,SYNONYM,同义词：接收坑 与 接收井 语义相同，应统一命名,HIGH,2,5,,人工审核后可合并到标准实体,PENDING
+EN-004,粉质粘土,粉质黏土,SYNONYM,同义词：粉质粘土 与 粉质黏土 语义相同，应统一命名,HIGH,2,2,,人工审核后可合并到标准实体,PENDING
+EN-005,沉降观测,沉降监测,SYNONYM,同义词：沉降观测 与 沉降监测 语义相同，应统一命名,HIGH,2,2,,人工审核后可合并到标准实体,PENDING
+EN-006,管线保护,既有管线保护,SYNONYM,同义词：管线保护 与 既有管线保护 语义相同，应统一命名,HIGH,2,2,,人工审核后可合并到标准实体,PENDING
+EN-001,该顶管,顶管,PLACEHOLDER,指代型实体：该顶管 应替换为具体实体名称,MEDIUM,9,0,,需人工确认具体指代对象后合并,PENDING
+EN-002,该工作井,工作井,PLACEHOLDER,指代型实体：该工作井 应替换为具体实体名称,MEDIUM,2,0,,需人工确认具体指代对象后合并,PENDING
+EN-003,该接收井,接收井,PLACEHOLDER,指代型实体：该接收井 应替换为具体实体名称,MEDIUM,2,0,,需人工确认具体指代对象后合并,PENDING
+EN-004,该管道,管道,PLACEHOLDER,指代型实体：该管道 应替换为具体实体名称,MEDIUM,2,0,,需人工确认具体指代对象后合并,PENDING
+EN-005,该工程,工程项目,PLACEHOLDER,指代型实体：该工程 应替换为具体实体名称,MEDIUM,2,0,,需人工确认具体指代对象后合并,PENDING
+EN-006,该顶管工作井及,工作井,PLACEHOLDER,指代型实体：该顶管工作井及 应替换为具体实体名称,MEDIUM,9,0,,需人工确认具体指代对象后合并,PENDING
+EN-007,对称、分层、均匀,对称、分层、均匀,PLACEHOLDER,指代型实体：对称、分层、均匀 应替换为具体实体名称,MEDIUM,11,0,,需人工确认具体指代对象后合并,PENDING
+EN-008,坚实、平整,坚实、平整,PLACEHOLDER,指代型实体：坚实、平整 应替换为具体实体名称,MEDIUM,8,0,,需人工确认具体指代对象后合并,PENDING
+EN-009,动态调整,动态调整,PLACEHOLDER,指代型实体：动态调整 应替换为具体实体名称,MEDIUM,9,0,,需人工确认具体指代对象后合并,PENDING
+EN-001,补浆,注浆,THEME_VARIATION,同主题表达变体：补浆 与 注浆 属于同一主题概念,HIGH,2,4,,建议统一使用标准表达,PENDING
+EN-002,同步注浆,注浆,THEME_VARIATION,同主题表达变体：同步注浆 与 注浆 属于同一主题概念,HIGH,2,4,,建议统一使用标准表达,PENDING
+EN-003,二次补浆,注浆,THEME_VARIATION,同主题表达变体：二次补浆 与 注浆 属于同一主题概念,HIGH,2,4,,建议统一使用标准表达,PENDING
+EN-004,地表沉降,沉降,THEME_VARIATION,同主题表达变体：地表沉降 与 沉降 属于同一主题概念,HIGH,2,4,,建议统一使用标准表达,PENDING
+EN-005,沉降监测,沉降,THEME_VARIATION,同主题表达变体：沉降监测 与 沉降 属于同一主题概念,HIGH,2,4,,建议统一使用标准表达,PENDING
+EN-006,沉降报警值,沉降,THEME_VARIATION,同主题表达变体：沉降报警值 与 沉降 属于同一主题概念,HIGH,2,4,,建议统一使用标准表达,PENDING
+EN-007,燃气管线,管线,THEME_VARIATION,同主题表达变体：燃气管线 与 管线 属于同一主题概念,HIGH,2,2,,建议统一使用标准表达,PENDING
+EN-008,既有管线,管线,THEME_VARIATION,同主题表达变体：既有管线 与 管线 属于同一主题概念,HIGH,2,2,,建议统一使用标准表达,PENDING
+EN-009,管线保护,管线,THEME_VARIATION,同主题表达变体：管线保护 与 管线 属于同一主题概念,HIGH,2,2,,建议统一使用标准表达,PENDING
+EN-010,工作坑,工作井,THEME_VARIATION,同主题表达变体：工作坑 与 工作井 属于同一主题概念,HIGH,2,6,,建议统一使用标准表达,PENDING
+EN-011,顶进井,工作井,THEME_VARIATION,同主题表达变体：顶进井 与 工作井 属于同一主题概念,HIGH,2,6,,建议统一使用标准表达,PENDING
+EN-001,顶管工作井及,顶管工作井,BOUNDARY_ISSUE,实体边界问题：顶管工作井及 边界不清晰，应修正为 顶管工作井,MEDIUM,2,0,,需人工确认边界定义后修正,PENDING
+EN-002,工作井及接收井基坑工程的支护结构,工作井/接收井支护结构,BOUNDARY_ISSUE,实体边界问题：工作井及接收井基坑工程的支护结构 边界不清晰，应修正为 工作井/接收井支护结构,MEDIUM,2,0,,需人工确认边界定义后修正,PENDING
+EN-003,顶管上部河道,顶管穿越河道,BOUNDARY_ISSUE,实体边界问题：顶管上部河道 边界不清晰，应修正为 顶管穿越河道,MEDIUM,2,0,,需人工确认边界定义后修正,PENDING

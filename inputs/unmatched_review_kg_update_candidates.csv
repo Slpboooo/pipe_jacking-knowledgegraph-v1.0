@@ -1,0 +1,4 @@
+kg_update_id,original_review_item,possible_head,possible_relation,possible_tail,evidence_text,source_file,final_status,unmatched_reason,reason_unmatched,suggested_action,priority,review_status,candidate_type
+KG-001,允许沉降值 需人工审查,沉降,诱发风险,允许范围,,,CONFIRMED,"MOCK_DATA_NO_EVIDENCE, MOCK_DATA_NO_SOURCE, NEEDS_HUMAN_REVIEW",模拟数据无真实证据；模拟数据无来源文件；需人工复核,NEEDS_REAL_EVIDENCE,,PENDING,KG_UPDATE
+KG-002,工作井深度 需人工审查,工作井,工作井属性,工作井,,,CONFIRMED,"MOCK_DATA_NO_EVIDENCE, MOCK_DATA_NO_SOURCE, NEEDS_HUMAN_REVIEW",模拟数据无真实证据；模拟数据无来源文件；需人工复核,NEEDS_REAL_EVIDENCE,,PENDING,KG_UPDATE
+KG-003,接口形式 需人工审查,接口,规范要求,接口,,,CONFIRMED,"MOCK_DATA_NO_EVIDENCE, MOCK_DATA_NO_SOURCE, NEEDS_HUMAN_REVIEW",模拟数据无真实证据；模拟数据无来源文件；需人工复核,NEEDS_REAL_EVIDENCE,,PENDING,KG_UPDATE
