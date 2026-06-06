@@ -1,0 +1,7 @@
+{
+  "answer_requires_evidence": true,
+  "answer_requires_source_file": true,
+  "answer_requires_priority": true,
+  "forbid_fabrication": true,
+  "default_top_k": 20
+}
