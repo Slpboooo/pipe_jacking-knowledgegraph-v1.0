@@ -1,0 +1,57 @@
+{
+  "version": "V2.0",
+  "created_at": "2026-06-04T17:06:09.700563",
+  "input_dir": "",
+  "total_files": 0,
+  "total_knowledge_units": 476379,
+  "total_rule_triples": 6774,
+  "total_merged_triples": 6774,
+  "priority_distribution": {
+    "P1": 29676,
+    "P2": 31386,
+    "P3": 413905,
+    "P4": 1412
+  },
+  "relation_distribution": {
+    "进行": 1991,
+    "沉降值": 221,
+    "应": 1983,
+    "工作井属性": 183,
+    "接收井属性": 137,
+    "设置": 267,
+    "不得": 322,
+    "采用": 647,
+    "必须": 453,
+    "需要": 80,
+    "严禁": 105,
+    "诱发风险": 11,
+    "穿越": 97,
+    "注浆压力": 23,
+    "邻近": 30,
+    "管径": 35,
+    "覆土厚度": 22,
+    "注浆量": 14,
+    "顶进速度": 18,
+    "埋深": 50,
+    "报警值": 9,
+    "顶进长度": 61,
+    "控制值": 9,
+    "存在风险": 2,
+    "净距": 4
+  },
+  "modules_used": [
+    "modules.pipejacking.priority_engine",
+    "modules.pipejacking.rule_triple_extractor",
+    "modules.pipejacking.exporters",
+    "modules.pipejacking.knowledge_unit_splitter",
+    "modules.knowledge_graph_builder"
+  ],
+  "outputs": {
+    "inventory": "reports/raw_file_inventory.md",
+    "quality_check": "reports/knowledge_unit_quality_check.md",
+    "priority_units": "priority_results/pipejacking_priority_units.jsonl",
+    "rule_triples": "triples/rule_triples.jsonl",
+    "merged_triples": "triples/merged_triples.jsonl",
+    "validation_report": "validation_report.md"
+  }
+}
