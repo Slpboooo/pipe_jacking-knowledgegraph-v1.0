@@ -1,0 +1,254 @@
+[
+  {
+    "project_id": "DS-001",
+    "project_name": "粉砂层高水位顶管样例",
+    "task_type": "RISK_IDENTIFICATION",
+    "design_stage": "施工图设计",
+    "engineering_object": {
+      "pipe_section": "顶管区间A",
+      "working_shaft": "工作坑",
+      "receiving_shaft": "接收坑",
+      "pipe_diameter": "DN1200",
+      "pipe_material": "钢筋混凝土管",
+      "buried_depth": "8m",
+      "cover_depth": "4m",
+      "jacking_length": "120m",
+      "construction_method": "泥水平衡顶管"
+    },
+    "geology": {
+      "soil_layers": ["粉砂层", "粉质粘土"],
+      "special_soils": [],
+      "groundwater": "地下水位较高",
+      "confined_water": "无",
+      "permeability": "高"
+    },
+    "surrounding_environment": {
+      "buildings": [],
+      "pipelines": [],
+      "roads": ["城市道路"],
+      "bridges": [],
+      "rivers": [],
+      "sensitive_objects": []
+    },
+    "design_parameters": {
+      "clear_distance": "",
+      "settlement_limit": "",
+      "alarm_value": "",
+      "allowable_value": "",
+      "support_type": "",
+      "grouting_range": ""
+    },
+    "monitoring_focus": ["沉降监测"],
+    "user_question": "顶管穿越粉砂层，地下水位较高时应关注哪些施工风险？"
+  },
+  {
+    "project_id": "DS-002",
+    "project_name": "邻近燃气管线保护样例",
+    "task_type": "MEASURE_RECOMMENDATION",
+    "design_stage": "方案设计",
+    "engineering_object": {
+      "pipe_section": "顶管区间B",
+      "working_shaft": "工作井",
+      "receiving_shaft": "接收井",
+      "pipe_diameter": "DN1000",
+      "pipe_material": "钢筋混凝土管",
+      "buried_depth": "7m",
+      "cover_depth": "3m",
+      "jacking_length": "90m",
+      "construction_method": "土压平衡顶管"
+    },
+    "geology": {
+      "soil_layers": ["粉质黏土"],
+      "special_soils": [],
+      "groundwater": "一般",
+      "confined_water": "无",
+      "permeability": "中"
+    },
+    "surrounding_environment": {
+      "buildings": [],
+      "pipelines": ["既有燃气管线"],
+      "roads": ["市政道路"],
+      "bridges": [],
+      "rivers": [],
+      "sensitive_objects": []
+    },
+    "design_parameters": {
+      "clear_distance": "2m",
+      "settlement_limit": "",
+      "alarm_value": "",
+      "allowable_value": "",
+      "support_type": "",
+      "grouting_range": ""
+    },
+    "monitoring_focus": ["管线保护"],
+    "user_question": "顶管邻近既有燃气管线时需要采取哪些保护和监测措施？"
+  },
+  {
+    "project_id": "DS-003",
+    "project_name": "钢板桩工作井样例",
+    "task_type": "STANDARD_CONSTRAINT_CHECK",
+    "design_stage": "施工图设计",
+    "engineering_object": {
+      "pipe_section": "工作井段",
+      "working_shaft": "顶进井",
+      "receiving_shaft": "",
+      "pipe_diameter": "DN1500",
+      "pipe_material": "钢筋混凝土管",
+      "buried_depth": "9m",
+      "cover_depth": "5m",
+      "jacking_length": "60m",
+      "construction_method": "顶管"
+    },
+    "geology": {
+      "soil_layers": ["粉质粘土", "杂填土"],
+      "special_soils": [],
+      "groundwater": "较高",
+      "confined_water": "无",
+      "permeability": "中"
+    },
+    "surrounding_environment": {
+      "buildings": [],
+      "pipelines": [],
+      "roads": ["城市道路"],
+      "bridges": [],
+      "rivers": [],
+      "sensitive_objects": []
+    },
+    "design_parameters": {
+      "clear_distance": "",
+      "settlement_limit": "",
+      "alarm_value": "",
+      "allowable_value": "",
+      "support_type": "钢板桩支护",
+      "grouting_range": ""
+    },
+    "monitoring_focus": ["沉降监测"],
+    "user_question": "工作井采用钢板桩支护且周边有城市道路时，有哪些规范约束和监测要求？"
+  },
+  {
+    "project_id": "DS-004",
+    "project_name": "穿越河道样例",
+    "task_type": "MEASURE_RECOMMENDATION",
+    "design_stage": "方案设计",
+    "engineering_object": {
+      "pipe_section": "穿河段",
+      "working_shaft": "工作井",
+      "receiving_shaft": "接收井",
+      "pipe_diameter": "DN1350",
+      "pipe_material": "钢筋混凝土管",
+      "buried_depth": "10m",
+      "cover_depth": "6m",
+      "jacking_length": "180m",
+      "construction_method": "泥水平衡顶管"
+    },
+    "geology": {
+      "soil_layers": ["粉砂层"],
+      "special_soils": [],
+      "groundwater": "高",
+      "confined_water": "有",
+      "permeability": "高"
+    },
+    "surrounding_environment": {
+      "buildings": [],
+      "pipelines": [],
+      "roads": [],
+      "bridges": [],
+      "rivers": ["河道"],
+      "sensitive_objects": ["水体"]
+    },
+    "design_parameters": {
+      "clear_distance": "",
+      "settlement_limit": "",
+      "alarm_value": "",
+      "allowable_value": "",
+      "support_type": "",
+      "grouting_range": ""
+    },
+    "monitoring_focus": ["沉降监测", "位移监测"],
+    "user_question": "顶管穿越河道，存在水体影响时应采取哪些施工控制措施？"
+  },
+  {
+    "project_id": "DS-005",
+    "project_name": "沉降报警样例",
+    "task_type": "MONITORING_REQUIREMENT_RETRIEVAL",
+    "design_stage": "施工阶段",
+    "engineering_object": {
+      "pipe_section": "顶进监测段",
+      "working_shaft": "工作井",
+      "receiving_shaft": "接收井",
+      "pipe_diameter": "DN1200",
+      "pipe_material": "钢筋混凝土管",
+      "buried_depth": "8m",
+      "cover_depth": "4m",
+      "jacking_length": "100m",
+      "construction_method": "顶管"
+    },
+    "geology": {
+      "soil_layers": ["粉砂层"],
+      "special_soils": [],
+      "groundwater": "较高",
+      "confined_water": "无",
+      "permeability": "高"
+    },
+    "surrounding_environment": {
+      "buildings": ["邻近建筑物"],
+      "pipelines": ["地下管线"],
+      "roads": ["城市道路"],
+      "bridges": [],
+      "rivers": [],
+      "sensitive_objects": []
+    },
+    "design_parameters": {
+      "clear_distance": "",
+      "settlement_limit": "15mm",
+      "alarm_value": "10mm",
+      "allowable_value": "15mm",
+      "support_type": "",
+      "grouting_range": ""
+    },
+    "monitoring_focus": ["沉降监测", "报警值"],
+    "user_question": "顶管施工发生沉降报警时，应查询哪些监测指标、报警值和控制要求？"
+  },
+  {
+    "project_id": "DS-006",
+    "project_name": "综合联调样例",
+    "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+    "design_stage": "施工图设计",
+    "engineering_object": {
+      "pipe_section": "综合区间",
+      "working_shaft": "工作坑",
+      "receiving_shaft": "接收坑",
+      "pipe_diameter": "DN1500",
+      "pipe_material": "钢筋混凝土管",
+      "buried_depth": "9m",
+      "cover_depth": "5m",
+      "jacking_length": "160m",
+      "construction_method": "泥水平衡顶管"
+    },
+    "geology": {
+      "soil_layers": ["粉砂层", "粉质粘土"],
+      "special_soils": [],
+      "groundwater": "高",
+      "confined_water": "有",
+      "permeability": "高"
+    },
+    "surrounding_environment": {
+      "buildings": ["邻近建筑物"],
+      "pipelines": ["既有燃气管线", "给水管线"],
+      "roads": ["城市道路"],
+      "bridges": [],
+      "rivers": [],
+      "sensitive_objects": ["周边构筑物"]
+    },
+    "design_parameters": {
+      "clear_distance": "2m",
+      "settlement_limit": "15mm",
+      "alarm_value": "10mm",
+      "allowable_value": "15mm",
+      "support_type": "钢板桩支护",
+      "grouting_range": "穿越段注浆加固"
+    },
+    "monitoring_focus": ["沉降监测", "管线保护", "位移监测"],
+    "user_question": "粉砂层、高地下水、邻近既有管线和城市道路条件下，工作井与顶管施工需要哪些综合风险控制、规范约束和监测要求？"
+  }
+]
