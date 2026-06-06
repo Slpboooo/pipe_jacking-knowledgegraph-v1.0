@@ -1,0 +1,18 @@
+{
+  "candidate_id": "",
+  "candidate_type": "",
+  "source_entity": "",
+  "target_entity": "",
+  "suggested_relation": "",
+  "evidence_text": "",
+  "source_file": "",
+  "confidence": "",
+  "candidate_validity": "",
+  "review_status": "PENDING",
+  "reviewer_name": "",
+  "review_time": "",
+  "review_decision": "",
+  "review_comment": "",
+  "write_action": "",
+  "write_allowed": false
+}

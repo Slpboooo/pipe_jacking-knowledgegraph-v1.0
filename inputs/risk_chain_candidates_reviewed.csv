@@ -1,0 +1,13 @@
+chain_id,head_entity,tail_entity,suggested_relation,priority,confidence,head_exists,tail_exists,has_evidence,candidate_validity,review_reason,review_status
+RC-001,粉砂层,涌水涌砂,诱发风险,P1,HIGH,False,False,Yes,INVALID,头实体 '粉砂层' 不存在,REVIEWED
+RC-002,高水位,涌水涌砂,诱发风险,P1,HIGH,False,False,Yes,INVALID,头实体 '高水位' 不存在,REVIEWED
+RC-003,顶管施工,地表沉降,诱发风险,P1,HIGH,True,False,Yes,INVALID,尾实体 '地表沉降' 不存在,REVIEWED
+RC-004,顶管穿越,管线变形,诱发风险,P1,HIGH,False,False,Yes,INVALID,头实体 '顶管穿越' 不存在,REVIEWED
+RC-005,顶管穿越,建筑物沉降,诱发风险,P1,HIGH,False,False,Yes,INVALID,头实体 '顶管穿越' 不存在,REVIEWED
+RC-006,顶管穿越河道,坍塌冒顶,存在风险,P1,HIGH,False,True,Yes,INVALID,头实体 '顶管穿越河道' 不存在,REVIEWED
+RC-007,工作井深基坑,支护结构破坏,诱发风险,P1,HIGH,False,False,Yes,INVALID,头实体 '工作井深基坑' 不存在,REVIEWED
+RC-008,注浆不足,地面沉降,诱发风险,P2,MEDIUM,False,False,Yes,INVALID,头实体 '注浆不足' 不存在,REVIEWED
+RC-009,泥水压力异常,工作面失稳,诱发风险,P1,HIGH,False,False,Yes,INVALID,头实体 '泥水压力异常' 不存在,REVIEWED
+RC-010,顶进偏差,管道变形,诱发风险,P2,MEDIUM,False,False,Yes,INVALID,头实体 '顶进偏差' 不存在,REVIEWED
+RC-011,监测超限,沉降报警,诱发风险,P1,HIGH,False,False,Yes,INVALID,头实体 '监测超限' 不存在,REVIEWED
+RC-012,邻近建筑,不均匀沉降,诱发风险,P1,HIGH,False,False,Yes,INVALID,头实体 '邻近建筑' 不存在,REVIEWED

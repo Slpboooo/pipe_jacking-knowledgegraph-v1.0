@@ -1,0 +1,43 @@
+entity_name,topic_id,topic_name,suggested_relation,confidence,entity_exists,candidate_validity,review_reason,review_status
+注浆压力,TOPIC-08,注浆控制主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+注浆加固,TOPIC-08,注浆控制主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+同步注浆,TOPIC-08,注浆控制主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+二次补浆,TOPIC-08,注浆控制主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+注浆,TOPIC-08,注浆控制主题,BELONGS_TO,HIGH,True,VALID,实体存在且置信度为 HIGH,REVIEWED
+补浆,TOPIC-08,注浆控制主题,BELONGS_TO,HIGH,True,VALID,实体存在且置信度为 HIGH,REVIEWED
+沉降报警值,TOPIC-07,沉降监测主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+沉降监测,TOPIC-07,沉降监测主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+地表沉降,TOPIC-07,沉降监测主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+沉降,TOPIC-07,沉降监测主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+监测,TOPIC-07,沉降监测主题,BELONGS_TO,HIGH,True,VALID,实体存在且置信度为 HIGH,REVIEWED
+监测点,TOPIC-07,沉降监测主题,BELONGS_TO,HIGH,True,VALID,实体存在且置信度为 HIGH,REVIEWED
+工作井,TOPIC-02,工作井主题,BELONGS_TO,HIGH,True,VALID,实体存在且置信度为 HIGH,REVIEWED
+工作坑,TOPIC-02,工作井主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+顶进井,TOPIC-02,工作井主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+接收井,TOPIC-03,接收井主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+接收坑,TOPIC-03,接收井主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+粉砂层,TOPIC-04,地层与水文主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+粉质粘土,TOPIC-04,地层与水文主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+地层,TOPIC-04,地层与水文主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+地下水,TOPIC-04,地层与水文主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+燃气管线,TOPIC-06,管线保护主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+既有管线,TOPIC-06,管线保护主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+管线,TOPIC-06,管线保护主题,BELONGS_TO,HIGH,True,VALID,实体存在且置信度为 HIGH,REVIEWED
+管线保护,TOPIC-06,管线保护主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+强制要求,TOPIC-10,规范约束主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+规范要求,TOPIC-10,规范约束主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+禁止,TOPIC-10,规范约束主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+顶管,TOPIC-01,顶管主题,BELONGS_TO,HIGH,True,VALID,实体存在且置信度为 HIGH,REVIEWED
+泥水压力,TOPIC-09,施工参数主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+顶进力,TOPIC-09,施工参数主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+顶进速度,TOPIC-09,施工参数主题,BELONGS_TO,HIGH,True,VALID,实体存在且置信度为 HIGH,REVIEWED
+涌水涌砂,TOPIC-11,风险控制主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+工作面失稳,TOPIC-11,风险控制主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+地表沉降,TOPIC-11,风险控制主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+管线变形,TOPIC-11,风险控制主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+建筑物沉降,TOPIC-11,风险控制主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+道路沉降,TOPIC-11,风险控制主题,BELONGS_TO,HIGH,True,VALID,实体存在且置信度为 HIGH,REVIEWED
+降水,TOPIC-04,地层与水文主题,BELONGS_TO,MEDIUM,True,NEED_MANUAL_REVIEW,实体存在但置信度为 MEDIUM，需人工审核,REVIEWED
+建筑物,TOPIC-05,周边环境主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED
+道路,TOPIC-05,周边环境主题,BELONGS_TO,HIGH,True,VALID,实体存在且置信度为 HIGH,REVIEWED
+河道,TOPIC-05,周边环境主题,BELONGS_TO,HIGH,False,INVALID,实体在 Neo4j 中不存在,REVIEWED

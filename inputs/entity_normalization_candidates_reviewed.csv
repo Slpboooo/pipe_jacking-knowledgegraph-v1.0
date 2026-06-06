@@ -1,0 +1,30 @@
+source_entity,suggested_standard_entity,candidate_type,source_exists,target_exists,source_degree,target_degree,candidate_validity,review_reason,suggested_action,original_confidence
+工作坑,工作井,SYNONYM,False,True,0,6,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+顶进井,工作井,SYNONYM,False,True,0,6,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+接收坑,接收井,SYNONYM,False,False,0,0,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+粉质粘土,粉质黏土,SYNONYM,False,False,0,0,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+沉降观测,沉降监测,SYNONYM,False,False,0,0,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+管线保护,既有管线保护,SYNONYM,False,False,0,0,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+该顶管,顶管,PLACEHOLDER,True,True,9,22,NEED_MANUAL_REVIEW,指代型实体需人工确认具体指代对象,需人工审核,MEDIUM
+该工作井,工作井,PLACEHOLDER,False,True,0,6,INVALID,源实体在 Neo4j 中不存在,不建议采纳,MEDIUM
+该接收井,接收井,PLACEHOLDER,False,False,0,0,INVALID,源实体在 Neo4j 中不存在,不建议采纳,MEDIUM
+该管道,管道,PLACEHOLDER,False,True,0,7,INVALID,源实体在 Neo4j 中不存在,不建议采纳,MEDIUM
+该工程,工程项目,PLACEHOLDER,False,False,0,0,INVALID,源实体在 Neo4j 中不存在,不建议采纳,MEDIUM
+该顶管工作井及,工作井,PLACEHOLDER,True,True,9,6,NEED_MANUAL_REVIEW,指代型实体需人工确认具体指代对象,需人工审核,MEDIUM
+对称、分层、均匀,对称、分层、均匀,PLACEHOLDER,True,True,11,11,NEED_MANUAL_REVIEW,指代型实体需人工确认具体指代对象,需人工审核,MEDIUM
+坚实、平整,坚实、平整,PLACEHOLDER,True,True,8,8,NEED_MANUAL_REVIEW,指代型实体需人工确认具体指代对象,需人工审核,MEDIUM
+动态调整,动态调整,PLACEHOLDER,True,True,9,9,NEED_MANUAL_REVIEW,指代型实体需人工确认具体指代对象,需人工审核,MEDIUM
+补浆,注浆,THEME_VARIATION,True,True,3,4,VALID,源实体和目标实体都存在,建议采纳,HIGH
+同步注浆,注浆,THEME_VARIATION,False,True,0,4,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+二次补浆,注浆,THEME_VARIATION,False,True,0,4,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+地表沉降,沉降,THEME_VARIATION,False,False,0,0,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+沉降监测,沉降,THEME_VARIATION,False,False,0,0,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+沉降报警值,沉降,THEME_VARIATION,False,False,0,0,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+燃气管线,管线,THEME_VARIATION,False,True,0,1,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+既有管线,管线,THEME_VARIATION,False,True,0,1,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+管线保护,管线,THEME_VARIATION,False,True,0,1,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+工作坑,工作井,THEME_VARIATION,False,True,0,6,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+顶进井,工作井,THEME_VARIATION,False,True,0,6,INVALID,源实体在 Neo4j 中不存在,不建议采纳,HIGH
+顶管工作井及,顶管工作井,BOUNDARY_ISSUE,True,True,4,1,NEED_MANUAL_REVIEW,实体边界问题需人工确认边界定义,需人工审核,MEDIUM
+工作井及接收井基坑工程的支护结构,工作井/接收井支护结构,BOUNDARY_ISSUE,True,False,1,0,WEAK,目标实体在 Neo4j 中不存在,需先创建目标实体,MEDIUM
+顶管上部河道,顶管穿越河道,BOUNDARY_ISSUE,False,False,0,0,INVALID,源实体在 Neo4j 中不存在,不建议采纳,MEDIUM
