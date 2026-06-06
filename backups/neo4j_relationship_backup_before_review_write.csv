@@ -1,0 +1,6 @@
+﻿relationship_id,head,relation_cn,tail,source_unit_id,source_file,evidence_text,priority,category,existing_review_decision,existing_final_status
+MOCK-REL-001,粉砂层,诱发风险,涌水涌砂,V2-TRIPLE-000001,104穿越方案.docx,5、工作井及接收井基坑围护结构水平位移及基坑周边地表沉降监测；,P1,地质条件,,
+MOCK-REL-002,地表沉降,控制值,20mm,V2-TRIPLE-000002,监测方案.docx,地表沉降控制值为20mm，报警值为30mm。,P1,监测指标,,
+MOCK-REL-003,注浆加固,防止,涌水涌砂,V2-TRIPLE-000003,注浆施工方案.docx,粉砂层应进行注浆加固，注浆压力控制在0.3-0.5MPa。,P1,施工措施,,
+MOCK-REL-004,既有管线,诱发风险,管线变形,V2-TRIPLE-000004,管线保护方案.docx,邻近既有管线，存在管线变形风险，需加强监测和保护措施。,P2,周边环境,,
+MOCK-REL-005,城市道路,诱发风险,道路沉降,V2-TRIPLE-000005,道路保护方案.docx,顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。,P2,周边环境,,

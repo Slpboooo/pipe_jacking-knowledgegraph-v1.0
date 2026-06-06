@@ -1,0 +1,31 @@
+{
+  "neo4j_uri": "bolt://localhost:7687",
+  "neo4j_user": "neo4j",
+  "neo4j_password_env": "NEO4J_PASSWORD",
+  "dry_run": true,
+  "match_strategy": [
+    "source_unit_id",
+    "evidence_text",
+    "source_file",
+    "head_relation_tail"
+  ],
+  "write_properties": [
+    "review_decision",
+    "final_status",
+    "review_comment",
+    "reviewer_name",
+    "review_time",
+    "review_source",
+    "review_batch_id",
+    "need_kg_update",
+    "need_llm_context_update",
+    "need_design_parameter_update"
+  ],
+  "candidate_node_enabled": true,
+  "backup_before_write": true,
+  "max_write_batch": 100,
+  "relationship_type": "RELATES_TO",
+  "candidate_label": "CandidateKnowledge",
+  "review_write_label_suffix": "_reviewed",
+  "env_var_note": "请在运行前设置环境变量: $env:NEO4J_PASSWORD='your_password' 或在 .env 文件中设置 NEO4J_PASSWORD"
+}

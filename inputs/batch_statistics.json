@@ -1,0 +1,31 @@
+{
+  "total_projects": 10,
+  "success_count": 10,
+  "failed_count": 0,
+  "partial_success_count": 0,
+  "review_pending_count": 0,
+  "review_completed_count": 0,
+  "success_rate": 100.0,
+  "total_errors": 0,
+  "total_review_items": 318,
+  "avg_review_items_per_project": 31.8,
+  "total_evidence_count": 77,
+  "review_decision_distribution": {
+    "KEEP_AS_CANDIDATE": 26,
+    "APPROVE": 159,
+    "REQUIRE_MORE_EVIDENCE": 133
+  },
+  "final_status_distribution": {
+    "CANDIDATE": 26,
+    "CONFIRMED": 159,
+    "NEED_MORE_EVIDENCE": 133
+  },
+  "item_type_distribution": {
+    "CANDIDATE_RISK": 26,
+    "NEED_HUMAN_JUDGEMENT": 148,
+    "PARAMETER_COMPLETION": 133,
+    "RISK_ANALYSIS": 11
+  },
+  "error_type_distribution": {},
+  "avg_stage_duration_seconds": {}
+}

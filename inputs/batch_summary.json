@@ -1,0 +1,16 @@
+{
+  "batch_id": "V4-BATCH-001",
+  "total_projects": 10,
+  "success_count": 10,
+  "failed_count": 0,
+  "partial_success_count": 0,
+  "review_pending_count": 0,
+  "review_completed_count": 0,
+  "average_runtime_seconds": 0.0,
+  "total_review_items": 318,
+  "total_confirmed_items": 159,
+  "total_candidate_items": 26,
+  "total_need_more_evidence_items": 133,
+  "total_errors": 0,
+  "success_rate": 100.0
+}
