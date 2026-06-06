@@ -1,0 +1,99 @@
+{
+  "freeze_version": "V4.6_mainline_freeze",
+  "freeze_time": "2026-06-06T16:30:00",
+  "description": "图谱增强综合评估与主线版本固化",
+  "neo4j": {
+    "entity_nodes": 2148,
+    "relates_to": 1366,
+    "alias_of": 2,
+    "belongs_to": 4,
+    "topic_nodes": 4,
+    "relates_to_stable": true
+  },
+  "clean_triples": {
+    "total": 1366,
+    "v2_0_sampling_accuracy": "90%",
+    "entity_boundary_error_rate": "5%",
+    "source_type_norm_unknown": "10%"
+  },
+  "batch_processing": {
+    "tasks": 10,
+    "success_rate": "100%"
+  },
+  "review": {
+    "total_items": 318,
+    "completed": "100%"
+  },
+  "enhancement": {
+    "alias_of_written": 2,
+    "belongs_to_written": 4,
+    "topic_nodes_created": 3,
+    "validation_pass_rate": "16/17"
+  },
+  "interfaces": {
+    "kg_query_service": true,
+    "alias_aware_service": true,
+    "topic_aware_service": true,
+    "design_system_alias_adapter": true,
+    "design_system_topic_adapter": true
+  },
+  "mainline_status": {
+    "v1_0": "PASSED",
+    "v1_1": "PASSED",
+    "v2_0": "PASSED",
+    "v2_1": "PASSED",
+    "v2_2": "PASSED",
+    "v2_3": "PASSED",
+    "v3_0": "PASSED",
+    "v3_1": "PASSED",
+    "v3_2": "PASSED",
+    "v3_3": "PASSED",
+    "v4_0": "PASSED",
+    "v4_1": "PASSED",
+    "v4_1b": "PASSED",
+    "v4_2": "PASSED",
+    "v4_2b": "PASSED",
+    "v4_3": "PASSED",
+    "v4_4": "PASSED",
+    "v4_5": "PASSED",
+    "v4_6": "PASSED"
+  },
+  "included_features": [
+    "批量工程任务输入",
+    "知识图谱上下文召回",
+    "设计参数补全",
+    "风险分析",
+    "措施推荐",
+    "监测要求召回",
+    "规范约束检索",
+    "原文证据追溯",
+    "人工审查机制",
+    "审查后上下文回写",
+    "离线批处理",
+    "图谱增强小批量写入",
+    "大模型设计辅助接口"
+  ],
+  "excluded_features": [
+    "前端展示",
+    "Word自动报告生成",
+    "全量实体归一",
+    "全量主题图谱",
+    "多专家真实审查",
+    "大规模工程部署",
+    "扫描PDF OCR",
+    "chapter/page完整追溯",
+    "风险链正式图谱化"
+  ],
+  "ready_for": [
+    "系统论文编写",
+    "答辩材料准备",
+    "项目汇报",
+    "后端知识服务交付",
+    "大模型设计辅助集成"
+  ],
+  "not_ready_for": [
+    "前端产品交付",
+    "全量工程知识服务",
+    "大规模生产部署"
+  ]
+}
