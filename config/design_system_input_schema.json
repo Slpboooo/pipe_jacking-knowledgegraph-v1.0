@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Design System Input Schema",
+  "type": "object",
+  "required": ["project_id", "task_type", "engineering_object", "geology", "surrounding_environment", "design_parameters", "monitoring_focus", "user_question"],
+  "properties": {
+    "project_id": {"type": "string"},
+    "project_name": {"type": "string"},
+    "task_type": {
+      "type": "string",
+      "enum": [
+        "DESIGN_PARAMETER_COMPLETION",
+        "RISK_IDENTIFICATION",
+        "MEASURE_RECOMMENDATION",
+        "STANDARD_CONSTRAINT_CHECK",
+        "MONITORING_REQUIREMENT_RETRIEVAL",
+        "COMPREHENSIVE_DESIGN_ASSISTANCE"
+      ]
+    },
+    "design_stage": {"type": "string"},
+    "engineering_object": {
+      "type": "object",
+      "properties": {
+        "pipe_section": {"type": "string"},
+        "working_shaft": {"type": "string"},
+        "receiving_shaft": {"type": "string"},
+        "pipe_diameter": {"type": "string"},
+        "pipe_material": {"type": "string"},
+        "buried_depth": {"type": "string"},
+        "cover_depth": {"type": "string"},
+        "jacking_length": {"type": "string"},
+        "construction_method": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "geology": {
+      "type": "object",
+      "properties": {
+        "soil_layers": {"type": "array", "items": {"type": "string"}},
+        "special_soils": {"type": "array", "items": {"type": "string"}},
+        "groundwater": {"type": "string"},
+        "confined_water": {"type": "string"},
+        "permeability": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "surrounding_environment": {
+      "type": "object",
+      "properties": {
+        "buildings": {"type": "array", "items": {"type": "string"}},
+        "pipelines": {"type": "array", "items": {"type": "string"}},
+        "roads": {"type": "array", "items": {"type": "string"}},
+        "bridges": {"type": "array", "items": {"type": "string"}},
+        "rivers": {"type": "array", "items": {"type": "string"}},
+        "sensitive_objects": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "design_parameters": {
+      "type": "object",
+      "properties": {
+        "clear_distance": {"type": "string"},
+        "settlement_limit": {"type": "string"},
+        "alarm_value": {"type": "string"},
+        "allowable_value": {"type": "string"},
+        "support_type": {"type": "string"},
+        "grouting_range": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "monitoring_focus": {"type": "array", "items": {"type": "string"}},
+    "user_question": {"type": "string"}
+  },
+  "additionalProperties": true
+}

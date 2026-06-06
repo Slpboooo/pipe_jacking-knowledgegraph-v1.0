@@ -1,0 +1,532 @@
+[
+  {
+    "case_id": "V3.2-CASE-001",
+    "case_name": "顶管穿越粉砂层高水位联合测试",
+    "task_types": ["DESIGN_PARAMETER_COMPLETION", "RISK_IDENTIFICATION", "MEASURE_RECOMMENDATION", "STANDARD_CONSTRAINT_CHECK", "MONITORING_REQUIREMENT_RETRIEVAL"],
+    "design_input": {
+      "project_id": "V32-001",
+      "project_name": "粉砂层高水位顶管联合测试",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工图设计",
+      "engineering_object": {
+        "pipe_section": "顶管区间A",
+        "working_shaft": "工作坑",
+        "receiving_shaft": "接收坑",
+        "pipe_diameter": "DN1200",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "8m",
+        "cover_depth": "4m",
+        "jacking_length": "120m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["粉砂层", "粉质粘土"],
+        "special_soils": [],
+        "groundwater": "地下水位较高",
+        "confined_water": "无",
+        "permeability": "高"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": [],
+        "roads": ["城市道路"],
+        "bridges": [],
+        "rivers": [],
+        "sensitive_objects": []
+      },
+      "design_parameters": {
+        "clear_distance": "",
+        "settlement_limit": "",
+        "alarm_value": "",
+        "allowable_value": "",
+        "support_type": "",
+        "grouting_range": ""
+      },
+      "monitoring_focus": ["沉降监测"],
+      "user_question": "顶管穿越粉砂层，地下水位较高时，需要补全哪些设计参数，并关注哪些风险、措施、监测和规范要求？"
+    },
+    "expected_focus": {
+      "risk_keywords": ["涌水", "涌砂", "沉降"],
+      "measure_keywords": ["止水", "降水", "注浆"],
+      "monitoring_keywords": ["沉降监测", "位移监测"],
+      "constraint_keywords": ["规范要求", "强制要求"]
+    }
+  },
+  {
+    "case_id": "V3.2-CASE-002",
+    "case_name": "邻近燃气管线保护联合测试",
+    "task_types": ["DESIGN_PARAMETER_COMPLETION", "RISK_IDENTIFICATION", "MEASURE_RECOMMENDATION", "STANDARD_CONSTRAINT_CHECK", "MONITORING_REQUIREMENT_RETRIEVAL"],
+    "design_input": {
+      "project_id": "V32-002",
+      "project_name": "邻近燃气管线顶管联合测试",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工图设计",
+      "engineering_object": {
+        "pipe_section": "顶管区间B",
+        "working_shaft": "工作井",
+        "receiving_shaft": "接收井",
+        "pipe_diameter": "DN1000",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "7m",
+        "cover_depth": "3.5m",
+        "jacking_length": "95m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["粉质黏土", "细��"],
+        "special_soils": [],
+        "groundwater": "中等",
+        "confined_water": "无",
+        "permeability": "中"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": ["中压燃气管线"],
+        "roads": ["市政支路"],
+        "bridges": [],
+        "rivers": [],
+        "sensitive_objects": ["燃气阀井"]
+      },
+      "design_parameters": {
+        "clear_distance": "",
+        "settlement_limit": "",
+        "alarm_value": "",
+        "allowable_value": "",
+        "support_type": "钢板桩",
+        "grouting_range": ""
+      },
+      "monitoring_focus": ["管线沉降监测", "地表沉降监测"],
+      "user_question": "顶管邻近既有燃气管线时，需要补全哪些控制参数，并采取哪些保护与监测措施？"
+    },
+    "expected_focus": {
+      "risk_keywords": ["管线变形", "沉降"],
+      "measure_keywords": ["管线保护", "加密监测"],
+      "monitoring_keywords": ["沉降观测点", "报警值"],
+      "constraint_keywords": ["控制值", "规范要求"]
+    }
+  },
+  {
+    "case_id": "V3.2-CASE-003",
+    "case_name": "下穿城市主干道联合测试",
+    "task_types": ["DESIGN_PARAMETER_COMPLETION", "RISK_IDENTIFICATION", "MEASURE_RECOMMENDATION", "STANDARD_CONSTRAINT_CHECK", "MONITORING_REQUIREMENT_RETRIEVAL"],
+    "design_input": {
+      "project_id": "V32-003",
+      "project_name": "下穿城市主干道联合测试",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工图设计",
+      "engineering_object": {
+        "pipe_section": "顶管区间C",
+        "working_shaft": "工作井",
+        "receiving_shaft": "接收井",
+        "pipe_diameter": "DN1200",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "9m",
+        "cover_depth": "3m",
+        "jacking_length": "150m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["粉土", "粉砂层"],
+        "special_soils": [],
+        "groundwater": "较高",
+        "confined_water": "无",
+        "permeability": "中高"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": ["雨水管"],
+        "roads": ["城市主干道"],
+        "bridges": [],
+        "rivers": [],
+        "sensitive_objects": ["交通繁忙路段"]
+      },
+      "design_parameters": {
+        "clear_distance": "",
+        "settlement_limit": "",
+        "alarm_value": "",
+        "allowable_value": "",
+        "support_type": "",
+        "grouting_range": ""
+      },
+      "monitoring_focus": ["路面沉降监测"],
+      "user_question": "顶管下穿城市主干道时，应如何补全参数并识别道路沉降相关风险和控制措施？"
+    },
+    "expected_focus": {
+      "risk_keywords": ["道路沉降", "监测超限"],
+      "measure_keywords": ["补浆", "加密监测"],
+      "monitoring_keywords": ["路面沉降", "报警值"],
+      "constraint_keywords": ["控制值", "强制要求"]
+    }
+  },
+  {
+    "case_id": "V3.2-CASE-004",
+    "case_name": "软土地层工作井联合测试",
+    "task_types": ["DESIGN_PARAMETER_COMPLETION", "RISK_IDENTIFICATION", "MEASURE_RECOMMENDATION", "STANDARD_CONSTRAINT_CHECK", "MONITORING_REQUIREMENT_RETRIEVAL"],
+    "design_input": {
+      "project_id": "V32-004",
+      "project_name": "软土地层工作井联合测试",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "初步设计",
+      "engineering_object": {
+        "pipe_section": "工作井段D",
+        "working_shaft": "工作井",
+        "receiving_shaft": "接收井",
+        "pipe_diameter": "DN800",
+        "pipe_material": "钢管",
+        "buried_depth": "6m",
+        "cover_depth": "2.5m",
+        "jacking_length": "80m",
+        "construction_method": "手掘式顶管"
+      },
+      "geology": {
+        "soil_layers": ["软土", "淤泥质土"],
+        "special_soils": ["软土"],
+        "groundwater": "较高",
+        "confined_water": "无",
+        "permeability": "低"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": [],
+        "roads": ["城市道路"],
+        "bridges": [],
+        "rivers": [],
+        "sensitive_objects": ["邻近道路路基"]
+      },
+      "design_parameters": {
+        "clear_distance": "",
+        "settlement_limit": "",
+        "alarm_value": "",
+        "allowable_value": "",
+        "support_type": "",
+        "grouting_range": ""
+      },
+      "monitoring_focus": ["围护位移监测", "沉降监测"],
+      "user_question": "工作井位于软土地层且周边存在道路时，需要重点补全哪些支护与监测参数？"
+    },
+    "expected_focus": {
+      "risk_keywords": ["支护风险", "沉降"],
+      "measure_keywords": ["支护", "降水"],
+      "monitoring_keywords": ["围护位移", "地表沉降"],
+      "constraint_keywords": ["规范要求"]
+    }
+  },
+  {
+    "case_id": "V3.2-CASE-005",
+    "case_name": "接收井邻近既有管线联合测试",
+    "task_types": ["DESIGN_PARAMETER_COMPLETION", "RISK_IDENTIFICATION", "MEASURE_RECOMMENDATION", "STANDARD_CONSTRAINT_CHECK", "MONITORING_REQUIREMENT_RETRIEVAL"],
+    "design_input": {
+      "project_id": "V32-005",
+      "project_name": "接收井邻近既有管线联合测试",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工图设计",
+      "engineering_object": {
+        "pipe_section": "接收井段E",
+        "working_shaft": "工作井",
+        "receiving_shaft": "接收井",
+        "pipe_diameter": "DN1200",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "8.5m",
+        "cover_depth": "3.2m",
+        "jacking_length": "110m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["粉质黏土", "中砂"],
+        "special_soils": [],
+        "groundwater": "较高",
+        "confined_water": "局部存在",
+        "permeability": "中高"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": ["给水管", "通信电缆"],
+        "roads": ["次干路"],
+        "bridges": [],
+        "rivers": [],
+        "sensitive_objects": ["接收井周边管线密集"]
+      },
+      "design_parameters": {
+        "clear_distance": "",
+        "settlement_limit": "",
+        "alarm_value": "",
+        "allowable_value": "",
+        "support_type": "钻孔灌注桩+内支撑",
+        "grouting_range": ""
+      },
+      "monitoring_focus": ["管线位移监测"],
+      "user_question": "接收井附近存在既有管线时，需要补全哪些净距和保护参数，并关注哪些风险？"
+    },
+    "expected_focus": {
+      "risk_keywords": ["管线变形", "接收井支护风险"],
+      "measure_keywords": ["管线保护", "专项监测"],
+      "monitoring_keywords": ["位移监测", "沉降监测"],
+      "constraint_keywords": ["规范要求", "控制值"]
+    }
+  },
+  {
+    "case_id": "V3.2-CASE-006",
+    "case_name": "穿越河道或水体联合测试",
+    "task_types": ["DESIGN_PARAMETER_COMPLETION", "RISK_IDENTIFICATION", "MEASURE_RECOMMENDATION", "STANDARD_CONSTRAINT_CHECK", "MONITORING_REQUIREMENT_RETRIEVAL"],
+    "design_input": {
+      "project_id": "V32-006",
+      "project_name": "穿越河道联合测试",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工图设计",
+      "engineering_object": {
+        "pipe_section": "河道穿越段F",
+        "working_shaft": "工作井",
+        "receiving_shaft": "接收井",
+        "pipe_diameter": "DN1350",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "10m",
+        "cover_depth": "5m",
+        "jacking_length": "180m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["粉砂层", "卵石层"],
+        "special_soils": [],
+        "groundwater": "高",
+        "confined_water": "存在",
+        "permeability": "高"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": [],
+        "roads": [],
+        "bridges": [],
+        "rivers": ["河道"],
+        "sensitive_objects": ["河道堤防"]
+      },
+      "design_parameters": {
+        "clear_distance": "",
+        "settlement_limit": "",
+        "alarm_value": "",
+        "allowable_value": "",
+        "support_type": "",
+        "grouting_range": ""
+      },
+      "monitoring_focus": ["水位监测", "沉降监测"],
+      "user_question": "顶管穿越河道或水体时，设计参数补全、风险识别和止水降水措施应如何联合考虑？"
+    },
+    "expected_focus": {
+      "risk_keywords": ["河道穿越风险", "涌水涌砂"],
+      "measure_keywords": ["止水", "降水", "封堵"],
+      "monitoring_keywords": ["水位监测", "沉降监测"],
+      "constraint_keywords": ["强制要求", "规范要求"]
+    }
+  },
+  {
+    "case_id": "V3.2-CASE-007",
+    "case_name": "管径与覆土不足联合测试",
+    "task_types": ["DESIGN_PARAMETER_COMPLETION", "RISK_IDENTIFICATION", "MEASURE_RECOMMENDATION", "STANDARD_CONSTRAINT_CHECK", "MONITORING_REQUIREMENT_RETRIEVAL"],
+    "design_input": {
+      "project_id": "V32-007",
+      "project_name": "覆土不足联合测试",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工图设计",
+      "engineering_object": {
+        "pipe_section": "浅覆土段G",
+        "working_shaft": "工作井",
+        "receiving_shaft": "接收井",
+        "pipe_diameter": "DN1200",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "4.8m",
+        "cover_depth": "1.4m",
+        "jacking_length": "65m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["粉土", "中砂"],
+        "special_soils": [],
+        "groundwater": "中等",
+        "confined_water": "无",
+        "permeability": "中"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": ["雨水管"],
+        "roads": ["城市支路"],
+        "bridges": [],
+        "rivers": [],
+        "sensitive_objects": []
+      },
+      "design_parameters": {
+        "clear_distance": "",
+        "settlement_limit": "",
+        "alarm_value": "",
+        "allowable_value": "",
+        "support_type": "",
+        "grouting_range": ""
+      },
+      "monitoring_focus": ["地表沉降监测"],
+      "user_question": "当管径 DN1200 且覆土厚度不足或接近下限时，需要补全哪些控制参数并重点防控哪些风险？"
+    },
+    "expected_focus": {
+      "risk_keywords": ["道路沉降", "顶进偏差"],
+      "measure_keywords": ["补浆", "速度控制"],
+      "monitoring_keywords": ["地表沉降", "报警值"],
+      "constraint_keywords": ["控制值"]
+    }
+  },
+  {
+    "case_id": "V3.2-CASE-008",
+    "case_name": "沉降报警联合测试",
+    "task_types": ["DESIGN_PARAMETER_COMPLETION", "RISK_IDENTIFICATION", "MEASURE_RECOMMENDATION", "STANDARD_CONSTRAINT_CHECK", "MONITORING_REQUIREMENT_RETRIEVAL"],
+    "design_input": {
+      "project_id": "V32-008",
+      "project_name": "沉降报警联合测试",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工阶段",
+      "engineering_object": {
+        "pipe_section": "报警处置段H",
+        "working_shaft": "工作井",
+        "receiving_shaft": "接收井",
+        "pipe_diameter": "DN1000",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "7m",
+        "cover_depth": "2.8m",
+        "jacking_length": "90m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["粉砂层"],
+        "special_soils": [],
+        "groundwater": "较高",
+        "confined_water": "无",
+        "permeability": "高"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": ["给水管"],
+        "roads": ["城市道路"],
+        "bridges": [],
+        "rivers": [],
+        "sensitive_objects": ["沉降报警点"]
+      },
+      "design_parameters": {
+        "clear_distance": "",
+        "settlement_limit": "需补充",
+        "alarm_value": "已报警",
+        "allowable_value": "",
+        "support_type": "",
+        "grouting_range": ""
+      },
+      "monitoring_focus": ["沉降报警", "位移监测"],
+      "user_question": "顶进过程中出现沉降报警时，应如何基于图谱补全控制参数、识别风险并推荐应急措施？"
+    },
+    "expected_focus": {
+      "risk_keywords": ["监测超限", "沉降"],
+      "measure_keywords": ["应急处置", "补浆"],
+      "monitoring_keywords": ["报警值", "控制值"],
+      "constraint_keywords": ["报警值", "强制要求"]
+    }
+  },
+  {
+    "case_id": "V3.2-CASE-009",
+    "case_name": "注浆压力顶进速度泥水压力联合控制测试",
+    "task_types": ["DESIGN_PARAMETER_COMPLETION", "RISK_IDENTIFICATION", "MEASURE_RECOMMENDATION", "STANDARD_CONSTRAINT_CHECK", "MONITORING_REQUIREMENT_RETRIEVAL"],
+    "design_input": {
+      "project_id": "V32-009",
+      "project_name": "联合控制参数测试",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工阶段",
+      "engineering_object": {
+        "pipe_section": "参数控制段I",
+        "working_shaft": "工作井",
+        "receiving_shaft": "接收井",
+        "pipe_diameter": "DN1200",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "8m",
+        "cover_depth": "3.5m",
+        "jacking_length": "130m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["细砂", "粉砂层"],
+        "special_soils": [],
+        "groundwater": "较高",
+        "confined_water": "无",
+        "permeability": "高"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": [],
+        "roads": ["城市次干道"],
+        "bridges": [],
+        "rivers": [],
+        "sensitive_objects": []
+      },
+      "design_parameters": {
+        "clear_distance": "",
+        "settlement_limit": "",
+        "alarm_value": "",
+        "allowable_value": "",
+        "support_type": "",
+        "grouting_range": "需补充"
+      },
+      "monitoring_focus": ["泥水压力", "顶进速度", "沉降监测"],
+      "user_question": "注浆压力、顶进速度、泥水压力需要联合控制时，图谱可支持哪些参数补全、风险分析和措施推荐？"
+    },
+    "expected_focus": {
+      "risk_keywords": ["泥水压力异常", "注浆不足", "顶进偏差"],
+      "measure_keywords": ["泥水压力控制", "顶进速度控制", "补浆"],
+      "monitoring_keywords": ["沉降监测", "报警值"],
+      "constraint_keywords": ["控制值", "规范要求"]
+    }
+  },
+  {
+    "case_id": "V3.2-CASE-010",
+    "case_name": "粉砂层高水位管线道路工作井综合工况联合测试",
+    "task_types": ["DESIGN_PARAMETER_COMPLETION", "RISK_IDENTIFICATION", "MEASURE_RECOMMENDATION", "STANDARD_CONSTRAINT_CHECK", "MONITORING_REQUIREMENT_RETRIEVAL"],
+    "design_input": {
+      "project_id": "V32-010",
+      "project_name": "综合工况联合测试",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工图设计",
+      "engineering_object": {
+        "pipe_section": "综合区间J",
+        "working_shaft": "工作坑",
+        "receiving_shaft": "接收坑",
+        "pipe_diameter": "DN1200",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "8.5m",
+        "cover_depth": "3.2m",
+        "jacking_length": "160m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["粉砂层", "粉质粘土"],
+        "special_soils": [],
+        "groundwater": "地下水位较高",
+        "confined_water": "局部承压水",
+        "permeability": "高"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": ["燃气管线", "给水管"],
+        "roads": ["城市主干道"],
+        "bridges": [],
+        "rivers": [],
+        "sensitive_objects": ["工作井周边地表", "道路", "既有管线"]
+      },
+      "design_parameters": {
+        "clear_distance": "",
+        "settlement_limit": "",
+        "alarm_value": "",
+        "allowable_value": "",
+        "support_type": "钻孔灌注桩+钢支撑",
+        "grouting_range": ""
+      },
+      "monitoring_focus": ["沉降监测", "管线位移监测", "围护位移监测"],
+      "user_question": "综合工况下，如何基于知识图谱完成设计参数补全、风险识别、措施推荐、监测要求与规范约束的联合输出？"
+    },
+    "expected_focus": {
+      "risk_keywords": ["涌水涌砂", "道路沉降", "管线变形", "支护风险"],
+      "measure_keywords": ["止水", "降水", "支护", "管线保护", "加密监测"],
+      "monitoring_keywords": ["沉降监测", "位移监测", "报警值"],
+      "constraint_keywords": ["强制要求", "规范要求", "控制值"]
+    }
+  }
+]

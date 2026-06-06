@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "KG Context Output Schema",
+  "type": "object",
+  "properties": {
+    "project_id": {"type": "string"},
+    "task_type": {"type": "string"},
+    "kg_context": {
+      "type": "object",
+      "properties": {
+        "risk_context": {"type": "array", "items": {"$ref": "#/definitions/contextItem"}},
+        "measure_context": {"type": "array", "items": {"$ref": "#/definitions/contextItem"}},
+        "standard_constraint_context": {"type": "array", "items": {"$ref": "#/definitions/contextItem"}},
+        "monitoring_context": {"type": "array", "items": {"$ref": "#/definitions/contextItem"}},
+        "design_parameter_context": {"type": "array", "items": {"$ref": "#/definitions/contextItem"}},
+        "evidence_context": {"type": "array", "items": {"$ref": "#/definitions/contextItem"}}
+      },
+      "required": ["risk_context", "measure_context", "standard_constraint_context", "monitoring_context", "design_parameter_context", "evidence_context"]
+    },
+    "priority_summary": {
+      "type": "object",
+      "properties": {
+        "P1": {"type": "integer"},
+        "P2": {"type": "integer"},
+        "P3": {"type": "integer"},
+        "P4": {"type": "integer"}
+      },
+      "required": ["P1", "P2", "P3", "P4"]
+    },
+    "candidate_items": {"type": "array", "items": {"$ref": "#/definitions/contextItem"}},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "prompt_ready_text": {"type": "string"}
+  },
+  "required": ["project_id", "task_type", "kg_context", "priority_summary", "candidate_items", "limitations", "prompt_ready_text"],
+  "definitions": {
+    "contextItem": {
+      "type": "object",
+      "properties": {
+        "head": {"type": "string"},
+        "relation": {"type": "string"},
+        "tail": {"type": "string"},
+        "priority": {"type": "string"},
+        "source_file": {"type": "string"},
+        "evidence_text": {"type": "string"},
+        "confidence": {},
+        "source_type_norm": {"type": "string"},
+        "is_candidate": {"type": "boolean"},
+        "need_review": {"type": "boolean"}
+      },
+      "required": ["head", "relation", "tail", "priority", "source_file", "evidence_text", "confidence", "source_type_norm", "is_candidate", "need_review"]
+    }
+  }
+}
