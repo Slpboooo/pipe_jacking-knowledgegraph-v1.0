@@ -1,0 +1,101 @@
+[
+  {
+    "head": "⑤对达到或超过变形监测",
+    "relation": "报警值",
+    "tail": "的变形监测点应有报警标示",
+    "source_file": "2023.06.17（专家评审后修改版）五柳岛顶管沉井、顶管及加固工程施工方案.pdf",
+    "source_type": "CONSTRUCTION_PLAN",
+    "priority": "P1",
+    "category": "MON",
+    "evidence_text": "⑤对达到或超过变形监测报警值的变形监测点应有报警标示；",
+    "confidence": 0.85
+  },
+  {
+    "head": "监测数据达到监测",
+    "relation": "报警值",
+    "tail": "的累计值",
+    "source_file": "余热项目一期过220国道、过玉清路、过经十西路、过玉符河顶管工作井基坑支护工程基坑专项施工方案-2023.2.28（最终）.doc",
+    "source_type": "CONSTRUCTION_PLAN",
+    "priority": "P1",
+    "category": "MON",
+    "evidence_text": "监测数据达到监测报警值的累计值；",
+    "confidence": 0.85
+  },
+  {
+    "head": "1、监测数据达到监测",
+    "relation": "报警值",
+    "tail": "的累计值",
+    "source_file": "庄科安置区基础设施项目（大正路南延）施工总承包-污水管道专项施工方案.docx",
+    "source_type": "CONSTRUCTION_PLAN",
+    "priority": "P1",
+    "category": "MON",
+    "evidence_text": "1、监测数据达到监测报警值的累计值。",
+    "confidence": 0.85
+  },
+  {
+    "head": "①监测数据达到监测",
+    "relation": "报警值",
+    "tail": "的累计值",
+    "source_file": "燕博路专项方案论证修改版.pdf",
+    "source_type": "UNKNOWN",
+    "priority": "P1",
+    "category": "MON",
+    "evidence_text": "①监测数据达到监测报警值的累计值；",
+    "confidence": 0.85
+  },
+  {
+    "head": "）监测数据达到监测",
+    "relation": "报警值",
+    "tail": "的累计值",
+    "source_file": "施工标1标市政道路雨污分流改造工程污水顶管监测方案.doc",
+    "source_type": "MONITORING_DOCUMENT",
+    "priority": "P1",
+    "category": "MON",
+    "evidence_text": "）监测数据达到监测报警值的累计值；",
+    "confidence": 0.85
+  },
+  {
+    "head": "当监测数据达到监测",
+    "relation": "报警值",
+    "tail": "的累计值",
+    "source_file": "施工标1标市政道路雨污分流改造工程污水顶管监测方案.doc",
+    "source_type": "MONITORING_DOCUMENT",
+    "priority": "P1",
+    "category": "MON",
+    "evidence_text": "当监测数据达到监测报警值的累计值；",
+    "confidence": 0.85
+  },
+  {
+    "head": "1）监测数据达到监测",
+    "relation": "报警值",
+    "tail": "的累计值",
+    "source_file": "橛山顶管专项方案.pdf",
+    "source_type": "UNKNOWN",
+    "priority": "P1",
+    "category": "MON",
+    "evidence_text": "1）监测数据达到监测报警值的累计值；",
+    "confidence": 0.85
+  },
+  {
+    "head": "a.当监测数据达到监测",
+    "relation": "报警值",
+    "tail": "的累计值",
+    "source_file": "滨河南路监测方案.pdf",
+    "source_type": "MONITORING_DOCUMENT",
+    "priority": "P1",
+    "category": "MON",
+    "evidence_text": "a.当监测数据达到监测报警值的累计值；",
+    "confidence": 0.85
+  },
+  {
+    "head": "（1）顶管掘进期间沉降日变量",
+    "relation": "报警值",
+    "tail": "±3mm累计沉降量控制在+10mm～-30mm",
+    "source_file": "二环西路北太平河管道顶管施工方案0426(1).docx",
+    "source_type": "CONSTRUCTION_PLAN",
+    "priority": "P1",
+    "category": "MON",
+    "evidence_text": "（1）顶管掘进期间沉降日变量报警值为±3mm累计沉降量控制在+10mm～-30mm。",
+    "confidence": 0.85
+  }
+]
