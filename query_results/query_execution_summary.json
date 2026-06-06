@@ -1,0 +1,182 @@
+[
+  {
+    "query_name": "query_01_graph_count",
+    "rows": 1,
+    "hit": 1
+  },
+  {
+    "query_name": "query_02_relation_distribution",
+    "rows": 25,
+    "hit": 1
+  },
+  {
+    "query_name": "query_03_priority_distribution",
+    "rows": 4,
+    "hit": 1
+  },
+  {
+    "query_name": "query_04_source_type_distribution",
+    "rows": 1,
+    "hit": 1
+  },
+  {
+    "query_name": "query_05_top_entities",
+    "rows": 30,
+    "hit": 1
+  },
+  {
+    "query_name": "query_06_pipejacking_entities",
+    "rows": 80,
+    "hit": 1
+  },
+  {
+    "query_name": "query_07_working_shaft_entities",
+    "rows": 80,
+    "hit": 1
+  },
+  {
+    "query_name": "query_08_receiving_shaft_entities",
+    "rows": 80,
+    "hit": 1
+  },
+  {
+    "query_name": "query_09_pipeline_entities",
+    "rows": 80,
+    "hit": 1
+  },
+  {
+    "query_name": "query_10_pipe_segment_entities",
+    "rows": 46,
+    "hit": 1
+  },
+  {
+    "query_name": "query_11_geology_entities",
+    "rows": 26,
+    "hit": 1
+  },
+  {
+    "query_name": "query_12_soil_entities",
+    "rows": 20,
+    "hit": 1
+  },
+  {
+    "query_name": "query_13_groundwater_entities",
+    "rows": 80,
+    "hit": 1
+  },
+  {
+    "query_name": "query_14_settlement_entities",
+    "rows": 80,
+    "hit": 1
+  },
+  {
+    "query_name": "query_15_grouting_entities",
+    "rows": 80,
+    "hit": 1
+  },
+  {
+    "query_name": "query_16_parameter_entities",
+    "rows": 22,
+    "hit": 1
+  },
+  {
+    "query_name": "query_17_utility_entities",
+    "rows": 80,
+    "hit": 1
+  },
+  {
+    "query_name": "query_18_surrounding_entities",
+    "rows": 80,
+    "hit": 1
+  },
+  {
+    "query_name": "query_19_crossing_relations",
+    "rows": 64,
+    "hit": 1
+  },
+  {
+    "query_name": "query_20_measure_relations",
+    "rows": 80,
+    "hit": 1
+  },
+  {
+    "query_name": "query_21_control_relations",
+    "rows": 0,
+    "hit": 0
+  },
+  {
+    "query_name": "query_22_alarm_relations",
+    "rows": 9,
+    "hit": 1
+  },
+  {
+    "query_name": "query_23_mandatory_relations",
+    "rows": 80,
+    "hit": 1
+  },
+  {
+    "query_name": "query_24_forbidden_relations",
+    "rows": 62,
+    "hit": 1
+  },
+  {
+    "query_name": "query_25_evidence_triples",
+    "rows": 100,
+    "hit": 1
+  },
+  {
+    "query_name": "query_26_evidence_sample_50",
+    "rows": 50,
+    "hit": 1
+  },
+  {
+    "query_name": "path_01_pipejacking_geology",
+    "rows": 14,
+    "hit": 1
+  },
+  {
+    "query_name": "path_02_pipejacking_environment",
+    "rows": 36,
+    "hit": 1
+  },
+  {
+    "query_name": "path_03_geology_risk",
+    "rows": 38,
+    "hit": 1
+  },
+  {
+    "query_name": "path_04_risk_measure",
+    "rows": 50,
+    "hit": 1
+  },
+  {
+    "query_name": "path_05_parameter_monitoring",
+    "rows": 50,
+    "hit": 1
+  },
+  {
+    "query_name": "path_06_standard_design",
+    "rows": 50,
+    "hit": 1
+  },
+  {
+    "query_name": "path_07_shaft_support_measure",
+    "rows": 50,
+    "hit": 1
+  },
+  {
+    "query_name": "path_08_pipeline_protection_monitoring",
+    "rows": 50,
+    "hit": 1
+  },
+  {
+    "query_name": "path_09_waterbody_crossing_control",
+    "rows": 50,
+    "hit": 1
+  },
+  {
+    "query_name": "path_10_settlement_alarm_control",
+    "rows": 50,
+    "hit": 1
+  }
+]

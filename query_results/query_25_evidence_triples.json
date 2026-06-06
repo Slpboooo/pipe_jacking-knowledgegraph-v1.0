@@ -1,0 +1,1002 @@
+[
+  {
+    "head": "1、施工用水主要包括生活用水、泥水平衡顶管机施工用水",
+    "relation_cn": "工作井属性",
+    "tail": "和接收井土体加固的泥浆护壁用水",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "CON",
+    "evidence_text": "1、施工用水主要包括生活用水、泥水平衡顶管机施工用水、工作井和接收井土体加固的泥浆护壁用水；"
+  },
+  {
+    "head": "施工用水主要包括生活用水、泥水平衡顶管机施工用水",
+    "relation_cn": "工作井属性",
+    "tail": "和接收井土体加固的泥浆护壁用水",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "CON",
+    "evidence_text": "、施工用水主要包括生活用水、泥水平衡顶管机施工用水、工作井和接收井土体加固的泥浆护壁用水；"
+  },
+  {
+    "head": "1、施工用水主要包括生活用水、泥水平衡顶管机施工用水、工作井和",
+    "relation_cn": "接收井属性",
+    "tail": "土体加固的泥浆护壁用水",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "CON",
+    "evidence_text": "1、施工用水主要包括生活用水、泥水平衡顶管机施工用水、工作井和接收井土体加固的泥浆护壁用水；"
+  },
+  {
+    "head": "施工用水主要包括生活用水、泥水平衡顶管机施工用水、工作井和",
+    "relation_cn": "接收井属性",
+    "tail": "土体加固的泥浆护壁用水",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "CON",
+    "evidence_text": "、施工用水主要包括生活用水、泥水平衡顶管机施工用水、工作井和接收井土体加固的泥浆护壁用水；"
+  },
+  {
+    "head": "可以利用蓄水池储存",
+    "relation_cn": "工作井属性",
+    "tail": "和接收井降水时收集的地下水进行供给",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "GEO",
+    "evidence_text": "生活用水持续时间长，用水量小，可以利用蓄水池储存工作井和接收井降水时收集的地下水进行供给；"
+  },
+  {
+    "head": "可以利用蓄水池储存工作井和",
+    "relation_cn": "接收井属性",
+    "tail": "降水时收集的地下水进行供给",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "GEO",
+    "evidence_text": "生活用水持续时间长，用水量小，可以利用蓄水池储存工作井和接收井降水时收集的地下水进行供给；"
+  },
+  {
+    "head": "钢承口接头的钢套管与混凝土接缝",
+    "relation_cn": "采用措施",
+    "tail": "聚硫密封膏勾缝",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "BG",
+    "evidence_text": "管道传力面上用胶粘剂粘环形木垫圈，单层楔形橡胶密封柔性接口，钢承口接头的钢套管与混凝土接缝采用聚硫密封膏勾缝。"
+  },
+  {
+    "head": "排）高压旋喷桩",
+    "relation_cn": "施工操作",
+    "tail": "土体加固",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MEA",
+    "evidence_text": "排）高压旋喷桩进行土体加固。"
+  },
+  {
+    "head": "水泵、井管维修",
+    "relation_cn": "规范要求",
+    "tail": "逐一进行",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "、抽降后应连续抽水，不应中途间断，水泵、井管维修应逐一进行。"
+  },
+  {
+    "head": "停止降水条件：满足底板抗突涌要求",
+    "relation_cn": "需要",
+    "tail": "满足建筑物的抗浮要求",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "ENV",
+    "evidence_text": "停止降水条件：满足底板抗突涌要求、需要满足建筑物的抗浮要求。"
+  },
+  {
+    "head": "监测单位",
+    "relation_cn": "规范要求",
+    "tail": "及早施工坑外潜水位观测孔",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MON",
+    "evidence_text": "、降水井运行\r在降水井正式抽水前，监测单位应及早施工坑外潜水位观测孔。"
+  },
+  {
+    "head": "潜水水位观测孔施工完成后及时开启降水井",
+    "relation_cn": "施工操作",
+    "tail": "疏干降水",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MEA",
+    "evidence_text": "潜水水位观测孔施工完成后及时开启降水井进行疏干降水。"
+  },
+  {
+    "head": "在抽水工期充足的条件下降水后",
+    "relation_cn": "规范要求",
+    "tail": "满足基坑分层开挖需求",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MEA",
+    "evidence_text": "一般应施工一口，投入运行一口，在抽水工期充足的条件下降水后应满足基坑分层开挖需求。"
+  },
+  {
+    "head": "并局部工作井内",
+    "relation_cn": "设置",
+    "tail": "降水井",
+    "source_file": "(专家评审修改后)党杨路簸萁山南路过池塘位置顶管支护设计总说明.docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "GEO",
+    "evidence_text": "1.根据现场实际勘测情况，现状地下水位基本位于基底以上位置，基坑地下水处理需通过坑内设置排水沟及集水坑等集水明排的方式按需控制降水，并局部工作井内设置降水井。"
+  },
+  {
+    "head": "降水井",
+    "relation_cn": "规范要求",
+    "tail": "合理布设排水管道并便于接入施工现场排水设施",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MEA",
+    "evidence_text": "）降水运行前，降水井应合理布设排水管道并便于接入施工现场排水设施；"
+  },
+  {
+    "head": "）降水前各降水井均",
+    "relation_cn": "规范要求",
+    "tail": "测量其井口标高、静止水位并进行相关记录",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MEA",
+    "evidence_text": "）降水前各降水井均应测量其井口标高、静止水位并进行相关记录；"
+  },
+  {
+    "head": "进一步检验供电系统、抽水设备、排水系统及",
+    "relation_cn": "规范要求",
+    "tail": "急预案能否满足降水要求",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P1",
+    "category": "MEA",
+    "evidence_text": "）正式降水前必须进行试运行，进一步检验供电系统、抽水设备、排水系统及应急预案能否满足降水要求；"
+  },
+  {
+    "head": "降水井水位观测可利用相",
+    "relation_cn": "规范要求",
+    "tail": "观测井进行",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MEA",
+    "evidence_text": "降水井水位观测可利用相应观测井进行；"
+  },
+  {
+    "head": "围檩及内支撑",
+    "relation_cn": "采用措施",
+    "tail": "焊接连接",
+    "source_file": "济平干渠防护堤穿越专项施工方案-石热入济M2(1).pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "BG",
+    "evidence_text": "围檩及内支撑采用焊接连接。"
+  },
+  {
+    "head": "钢管桩和围檩及内支撑",
+    "relation_cn": "采用措施",
+    "tail": "焊接连接",
+    "source_file": "港沟至西泉泸高压燃气管线工程（港九路至西泉泸）穿越G2001绕城高速顶管工程工作井（K8.800）专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "BG",
+    "evidence_text": "型钢，围檩中心点位置详见设计方案，钢管桩和围檩及内支撑采用焊接连接。"
+  },
+  {
+    "head": "拉森钢板桩和围檩及内支撑",
+    "relation_cn": "采用措施",
+    "tail": "焊接连接",
+    "source_file": "顶管穿越韩刘干渠基坑支护工程基坑专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P1",
+    "category": "BG",
+    "evidence_text": "型钢，围檩中心点位置详见支护剖面，拉森钢板桩和围檩及内支撑采用焊接连接。"
+  },
+  {
+    "head": "和围檩及内支撑",
+    "relation_cn": "采用措施",
+    "tail": "焊接连接",
+    "source_file": "顶管穿越潘王路工程专项施工方案.pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "BG",
+    "evidence_text": "和围檩及内支撑采用焊接连接。"
+  },
+  {
+    "head": "板桩和围檩及内支撑",
+    "relation_cn": "采用措施",
+    "tail": "焊接连接",
+    "source_file": "顶管穿越韩刘干渠专项施工方案（论证完成）.pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "BG",
+    "evidence_text": "板桩和围檩及内支撑采用焊接连接。"
+  },
+  {
+    "head": "钢拉森钢板桩和围檩及内支撑",
+    "relation_cn": "采用措施",
+    "tail": "焊接连接",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "BG",
+    "evidence_text": "型钢，钢拉森钢板桩和围檩及内支撑采用焊接连接。"
+  },
+  {
+    "head": "在吊装过程中",
+    "relation_cn": "强制要求",
+    "tail": "保持支撑平稳、无碰撞、无变形",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P1",
+    "category": "NOR",
+    "evidence_text": "）检查合格的支撑用吊车吊装到位，支撑吊装采用两点起吊，在吊装过程中必须保持支撑平稳、无碰撞、无变形。"
+  },
+  {
+    "head": "开挖过程中",
+    "relation_cn": "严禁",
+    "tail": "碰撞型钢支撑",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P1",
+    "category": "NOR",
+    "evidence_text": "型钢支撑以下区域无法采用大型长臂挖掘机进行开挖时，可采用小型挖掘机进行开挖，必要时辅以人工，开挖过程中严禁碰撞型钢支撑。"
+  },
+  {
+    "head": "导轨",
+    "relation_cn": "规范要求",
+    "tail": "和预埋槽钢焊接在一起",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "顶管机和混凝土管应安放在导轨上，以保证混凝土顶进方向的精度，导轨应和预埋槽钢焊接在一起。"
+  },
+  {
+    "head": "安装导轨",
+    "relation_cn": "规范要求",
+    "tail": "先复核管道中心线的位置",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "安装导轨应先复核管道中心线的位置。"
+  },
+  {
+    "head": "导轨坡度",
+    "relation_cn": "规范要求",
+    "tail": "与设计管道坡度一致",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P1",
+    "category": "DES",
+    "evidence_text": "两根导轨必须保持相互平行，导轨坡度应与设计管道坡度一致。"
+  },
+  {
+    "head": "其合力的作用点在管道的中心上每个千斤顶的安装纵向坡度",
+    "relation_cn": "规范要求",
+    "tail": "与管道设计坡度一致",
+    "source_file": "（6.2专家评审修改版）五柳岛顶管沉井及顶管工程施工方案.docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "DES",
+    "evidence_text": "主顶油缸选用8000KN的千斤顶，固定在稳固的支架上，支架焊在井底的预留板上，千斤顶着力点应在管轴圆心高度外壁上，对称布置，其合力的作用点在管道的中心上每个千斤顶的安装纵向坡度应与管道设计坡度一致。"
+  },
+  {
+    "head": "心上每个千斤顶的安装纵向坡度",
+    "relation_cn": "规范要求",
+    "tail": "与管道设计坡度一致",
+    "source_file": "xxx勘探方案.pdf",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "DES",
+    "evidence_text": "心上每个千斤顶的安装纵向坡度应与管道设计坡度一致。"
+  },
+  {
+    "head": "每个千斤顶的安装纵向坡度",
+    "relation_cn": "规范要求",
+    "tail": "与管道设计坡度一致",
+    "source_file": "飞跃大道专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "DES",
+    "evidence_text": "每个千斤顶的安装纵向坡度应与管道设计坡度一致。"
+  },
+  {
+    "head": "的中心上每个千斤顶的安装纵向坡度",
+    "relation_cn": "规范要求",
+    "tail": "与管道设计坡度一致",
+    "source_file": "燕博路专项方案论证修改版.pdf",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "DES",
+    "evidence_text": "的中心上每个千斤顶的安装纵向坡度应与管道设计坡度一致。"
+  },
+  {
+    "head": "每个千斤顶的纵线坡度",
+    "relation_cn": "规范要求",
+    "tail": "与管道设计坡度一致",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "DES",
+    "evidence_text": "每个千斤顶的纵线坡度应与管道设计坡度一致。"
+  },
+  {
+    "head": "4.1钢筋的连接方式",
+    "relation_cn": "规范要求",
+    "tail": "符合设计要求",
+    "source_file": "无影山中路供热工程兴济河顶管方案（盖章版）.pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "4.1钢筋的连接方式应符合设计要求。"
+  },
+  {
+    "head": "接口抗渗试验",
+    "relation_cn": "规范要求",
+    "tail": "符合设计要求",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "，且应无碎裂，接口抗渗试验应符合设计要求。"
+  },
+  {
+    "head": "对于管道内木屑等杂物堵塞管道",
+    "relation_cn": "规范要求",
+    "tail": "及时清理",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "污泥泵若不出水，应停止运转，检查管路，防止管道堵塞造成污泥泵损坏，对于管道内木屑等杂物堵塞管道应及时清理。"
+  },
+  {
+    "head": "1）联系测量工作",
+    "relation_cn": "规范要求",
+    "tail": "包括方向传递、坐标传递及高程传递",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "1）联系测量工作应包括方向传递、坐标传递及高程传递；"
+  },
+  {
+    "head": "）联系测量工作",
+    "relation_cn": "规范要求",
+    "tail": "包括方向传递、坐标传递及高程传递",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "）联系测量工作应包括方向传递、坐标传递及高程传递；"
+  },
+  {
+    "head": "测量精度",
+    "relation_cn": "规范要求",
+    "tail": "满足国家三等水准测量规范要求",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "个固定水准点，每次停止顶进后沿顶管直线往返测量标高，测量精度应满足国家三等水准测量规范要求。"
+  },
+  {
+    "head": "进行纠偏设定时",
+    "relation_cn": "规范要求",
+    "tail": "遵守对角线的两组千斤顶伸出量之和与另一对角线的两组千斤顶伸出量之和相等的原则",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "CON",
+    "evidence_text": "进行纠偏设定时应遵守对角线的两组千斤顶伸出量之和与另一对角线的两组千斤顶伸出量之和相等的原则；"
+  },
+  {
+    "head": "中继间的推力业",
+    "relation_cn": "禁止",
+    "tail": "不提高",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P1",
+    "category": "CON",
+    "evidence_text": "但随着距离的增长，这段管道在经过不同的土质时，推力上升得很快，中继间的推力业不得不提高。"
+  },
+  {
+    "head": "顶管施工用的膨润土",
+    "relation_cn": "规范要求",
+    "tail": "选用钠基膨润土",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "顶管施工用的膨润土应选用钠基膨润土。"
+  },
+  {
+    "head": "置换的泥浆",
+    "relation_cn": "采用措施",
+    "tail": "纯水泥浆进行置换",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "CON",
+    "evidence_text": "置换的泥浆采用纯水泥浆进行置换。"
+  },
+  {
+    "head": "洞口止水圈",
+    "relation_cn": "规范要求",
+    "tail": "严格按设计要求的尺寸材料进行加工",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MEA",
+    "evidence_text": "防治措施：\r洞口止水圈应严格按设计要求的尺寸材料进行加工。"
+  },
+  {
+    "head": "洞口止水圈",
+    "relation_cn": "规范要求",
+    "tail": "按设计图纸的尺寸要求正确安装",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MEA",
+    "evidence_text": "洞口止水圈应按设计图纸的尺寸要求正确安装。"
+  },
+  {
+    "head": "①对导轨",
+    "relation_cn": "施工操作",
+    "tail": "加固或更换",
+    "source_file": "2023.06.17（专家评审后修改版）五柳岛顶管沉井、顶管及加固工程施工方案.pdf",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MEA",
+    "evidence_text": "①对导轨进行加固或更换。"
+  },
+  {
+    "head": "对导轨",
+    "relation_cn": "施工操作",
+    "tail": "加固或更换",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MEA",
+    "evidence_text": "防治措施：\r对导轨进行加固或更换。"
+  },
+  {
+    "head": "工作井及",
+    "relation_cn": "接收井属性",
+    "tail": "监测",
+    "source_file": "济淄线（章丘段）天然气迁改工程穿越G309国道顶管工程监测方案.pdf",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MON",
+    "evidence_text": "工作井及接收井监测。"
+  },
+  {
+    "head": "杆的底部中心点及杆尖各布设2个倾斜测点,以对倾斜情况",
+    "relation_cn": "施工操作",
+    "tail": "监测",
+    "source_file": "济淄线（章丘段）天然气迁改工程穿越G309国道顶管工程监测方案.pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "杆的底部中心点及杆尖各布设2个倾斜测点,以对倾斜情况进行监测。"
+  },
+  {
+    "head": "3）顶管路线上方地表",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "山东港华港沟至西泉泸高压管线工程顶管基坑监测方案- 穿越高速.pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "3）顶管路线上方地表沉降监测；"
+  },
+  {
+    "head": "④周边建筑物位移及",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "党杨路2(二环南路—经十路)南段马家庄基坑支护、顶管专项施工方案（2023年8月25日）.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "④周边建筑物位移及沉降监测。"
+  },
+  {
+    "head": "5、工作井及接收井基坑围护结构水平位移及基坑周边地表",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MON",
+    "evidence_text": "5、工作井及接收井基坑围护结构水平位移及基坑周边地表沉降监测；"
+  },
+  {
+    "head": "3、周边建构筑物、管线位移及",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "3、周边建构筑物、管线位移及沉降监测。"
+  },
+  {
+    "head": "2、顶管通过路线的路面",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "2、顶管通过路线的路面沉降监测。"
+  },
+  {
+    "head": "（4）周边建筑物",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "(专家评审修改后)党杨路簸萁山南路过池塘位置顶管支护设计总说明.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "（4）周边建筑物沉降监测。"
+  },
+  {
+    "head": "（6）周边构建筑物及河道挡墙",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "无影山中路供热工程兴济河顶管沉井设计总说明.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "（6）周边构建筑物及河道挡墙沉降监测。"
+  },
+  {
+    "head": "监测控制网主要用于建筑物",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "经六路小纬六路断点连接工程顶管监测方案.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "监测控制网主要用于建筑物沉降监测。"
+  },
+  {
+    "head": "）周边建筑物位移及",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "顶管穿越龙泉大道工程专项施工方案3.22(1).doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "）周边建筑物位移及沉降监测。"
+  },
+  {
+    "head": "建构筑物",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "龙泉山居供热管网配套工程基坑工程及顶管专项施工方案.pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "建构筑物沉降监测。"
+  },
+  {
+    "head": "按行业二等水准测量要求",
+    "relation_cn": "施工操作",
+    "tail": "监测",
+    "source_file": "(根据专家意见修改)济南热力集团有限公司聊热入济长距离供热工程齐河县一段（茌平区齐河县界-N1#泵站红线）供热管网项目顶管穿越新巴公河及引黄干渠、老巴公河工程项目基坑支护监测方案.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "采用美国产天宝DINI03电子水准仪配一对2m条码尺，按行业二等水准测量要求进行监测。"
+  },
+  {
+    "head": "极坐标法适用于顶管工作井及",
+    "relation_cn": "接收井属性",
+    "tail": "监测",
+    "source_file": "(根据专家意见修改)济南热力集团有限公司聊热入济长距离供热工程齐河县一段（茌平区齐河县界-N1#泵站红线）供热管网项目顶管穿越新巴公河及引黄干渠、老巴公河工程项目基坑支护监测方案.docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "ENV",
+    "evidence_text": "对于长距离不规则基坑围檩、管线等变形主体，可用全站仪监测水平位移，极坐标法适用于顶管工作井及接收井监测。"
+  },
+  {
+    "head": "还需对地面实行",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "长清区市政道路雨污分流工程专项施工方案 - 顶管.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "1）确保地面管线的安全，在控制好出土量的情况下，还需对地面实行沉降监测。"
+  },
+  {
+    "head": "（3）通过路线周边建筑物",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "市政道路雨污分流改造工程污水顶管专项施工方案.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "（3）通过路线周边建筑物沉降监测；"
+  },
+  {
+    "head": "（2）顶管工作井、接收井及通过路线的路面",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "市政道路雨污分流改造工程污水顶管专项施工方案.docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MON",
+    "evidence_text": "（2）顶管工作井、接收井及通过路线的路面沉降监测；"
+  },
+  {
+    "head": "故不考虑建筑物的",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "青城路污水工程泥水平衡顶管施工专项方案.pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "故不考虑建筑物的沉降监测。"
+  },
+  {
+    "head": "对基坑变形",
+    "relation_cn": "施工操作",
+    "tail": "监测",
+    "source_file": "春暄路专项施工方案--最终.(1).docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MON",
+    "evidence_text": "开挖前，应预先设立观测点，对基坑变形进行监测。"
+  },
+  {
+    "head": "由控制网来控制日常的",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "土压平衡顶管施工专项方案(最终版w版)(1).pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "测控制网，由控制网来控制日常的沉降监测。"
+  },
+  {
+    "head": "水平位移监测主要为对支护结构顶部水平位移",
+    "relation_cn": "施工操作",
+    "tail": "监测",
+    "source_file": "东风一级干渠专项施工方案(3.16).docx",
+    "source_type": "Unknown",
+    "priority": "P1",
+    "category": "MON",
+    "evidence_text": "水平位移监测主要为对支护结构顶部水平位移进行监测。"
+  },
+  {
+    "head": "（4）周边建筑物位移及",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "东风一级干渠专项施工方案(3.16).docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "（4）周边建筑物位移及沉降监测。"
+  },
+  {
+    "head": "并在管线和建构筑物上布置沉降观测点",
+    "relation_cn": "施工操作",
+    "tail": "监测",
+    "source_file": "东风一级干渠专项施工方案(3.16).docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "ENV",
+    "evidence_text": "（5）对顶管穿越的重要管线和建构筑物，在顶管穿越前先进行样洞开挖，以摸清管线的走向及埋深，并在管线和建构筑物上布置沉降观测点进行监测。"
+  },
+  {
+    "head": "竖向位移采用电子水准仪",
+    "relation_cn": "施工操作",
+    "tail": "监测",
+    "source_file": "余热项目一期过220国道、过玉清路、过经十西路、过玉符河顶管工作井基坑支护工程基坑专项施工方案-2023.2.28（最终）.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "竖向位移监测点的施测\r竖向位移采用电子水准仪进行监测。"
+  },
+  {
+    "head": "道路及地面",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "2023.06.17（专家评审后修改版）五柳岛顶管沉井、顶管及加固工程施工方案.pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "道路及地面沉降监测；"
+  },
+  {
+    "head": "工作井及接收井基坑围护结构水平位移及基坑周边地表",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MON",
+    "evidence_text": "、工作井及接收井基坑围护结构水平位移及基坑周边地表沉降监测；"
+  },
+  {
+    "head": "周边建筑物、管线位移及",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "ENV",
+    "evidence_text": "、周边建筑物、管线位移及沉降监测。"
+  },
+  {
+    "head": "顶管通过路线的路面",
+    "relation_cn": "沉降值",
+    "tail": "监测",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "、顶管通过路线的路面沉降监测。"
+  },
+  {
+    "head": "5、工作井及",
+    "relation_cn": "接收井属性",
+    "tail": "基坑围护结构水平位移及基坑周边地表沉降监测",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MON",
+    "evidence_text": "5、工作井及接收井基坑围护结构水平位移及基坑周边地表沉降监测；"
+  },
+  {
+    "head": "工作井及",
+    "relation_cn": "接收井属性",
+    "tail": "基坑围护结构水平位移及基坑周边地表沉降监测",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "MON",
+    "evidence_text": "、工作井及接收井基坑围护结构水平位移及基坑周边地表沉降监测；"
+  },
+  {
+    "head": "6、顶管",
+    "relation_cn": "穿越",
+    "tail": "区域的路面沉降变形监测",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "6、顶管穿越区域的路面沉降变形监测；"
+  },
+  {
+    "head": "顶管",
+    "relation_cn": "穿越",
+    "tail": "区域的路面沉降变形监测",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "、顶管穿越区域的路面沉降变形监测；"
+  },
+  {
+    "head": "6、顶管穿越区域的路面",
+    "relation_cn": "沉降值",
+    "tail": "变形监测",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "6、顶管穿越区域的路面沉降变形监测；"
+  },
+  {
+    "head": "顶管穿越区域的路面",
+    "relation_cn": "沉降值",
+    "tail": "变形监测",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "、顶管穿越区域的路面沉降变形监测；"
+  },
+  {
+    "head": "7、监测项目将根据现场情况物探资料",
+    "relation_cn": "施工操作",
+    "tail": "适当的调整",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "7、监测项目将根据现场情况物探资料进行适当的调整。"
+  },
+  {
+    "head": "监测项目将根据现场情况",
+    "relation_cn": "施工操作",
+    "tail": "适当的调整",
+    "source_file": "土压平衡顶管施工专项方案(最终版w版)(1).pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "监测项目将根据现场情况进行适当的调整；"
+  },
+  {
+    "head": "监测项目将根据现场情况物探资料",
+    "relation_cn": "施工操作",
+    "tail": "适当的调整",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "、监测项目将根据现场情况物探资料进行适当的调整。"
+  },
+  {
+    "head": "具体可根据",
+    "relation_cn": "需要",
+    "tail": "及时调整加密",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "MON",
+    "evidence_text": "、监测工作自始至终要与施工的进度相结合，监测频率应满足施工工况及环境保护的要求，监测频率安排见下表，具体可根据需要及时调整加密。"
+  },
+  {
+    "head": "预备不同型号排水泵和",
+    "relation_cn": "规范要求",
+    "tail": "急电源",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "的塑料棚布覆盖沟槽，预备不同型号排水泵和应急电源；"
+  },
+  {
+    "head": "未经验收或验收不合格的",
+    "relation_cn": "禁止",
+    "tail": "进行下道工序的施工",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P1",
+    "category": "MON",
+    "evidence_text": "）\r基坑工程支护结构施工（开挖支护）完成后，施工单位组织建设、勘察、设计、监理、监测及主体工程承包单位等相关单位进行基坑工程质量验收，未经验收或验收不合格的不得进行下道工序的施工。"
+  },
+  {
+    "head": "（5）顶管顶进工作井、盾构始发工作井的后背墙",
+    "relation_cn": "规范要求",
+    "tail": "坚实、平整",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "NOR",
+    "evidence_text": "（5）顶管顶进工作井、盾构始发工作井的后背墙应坚实、平整；"
+  },
+  {
+    "head": "（5）顶管顶进工作井的后背墙",
+    "relation_cn": "规范要求",
+    "tail": "坚实、平整",
+    "source_file": "无影山中路供热工程兴济河顶管方案（盖章版）.pdf",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "NOR",
+    "evidence_text": "（5）顶管顶进工作井的后背墙应坚实、平整；"
+  },
+  {
+    "head": "顶管顶进工作坑、后背墙",
+    "relation_cn": "规范要求",
+    "tail": "坚实、平整",
+    "source_file": "莱芜鲁中大街给水顶管施工方案 2023.6.6.pdf",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "顶管顶进工作坑、后背墙应坚实、平整；"
+  },
+  {
+    "head": "顶管顶进工作并、盾构始发工作井的后背墙",
+    "relation_cn": "规范要求",
+    "tail": "坚实、平整",
+    "source_file": "潘王路穿越白云湖干渠顶管施工方案（9.21定稿）.pdf",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "NOR",
+    "evidence_text": "1.2.2 顶管顶进工作并、盾构始发工作井的后背墙应坚实、平整；"
+  },
+  {
+    "head": "（2）顶管顶进工作井的后背墙",
+    "relation_cn": "规范要求",
+    "tail": "坚实、平整",
+    "source_file": "Y049顶管专项施工方案（修改后）(4).pdf",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "NOR",
+    "evidence_text": "（2）顶管顶进工作井的后背墙应坚实、平整；"
+  },
+  {
+    "head": "）顶管顶进工作井的后背墙",
+    "relation_cn": "规范要求",
+    "tail": "坚实、平整",
+    "source_file": "余热项目一期过220国道、过玉清路、过经十西路、过玉符河顶管工作井基坑支护工程基坑专项施工方案-2023.2.28（最终）.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "NOR",
+    "evidence_text": "）顶管顶进工作井的后背墙应坚实、平整；"
+  },
+  {
+    "head": "2）顶管顶进工作井的后背墙",
+    "relation_cn": "规范要求",
+    "tail": "坚实、平整",
+    "source_file": "2023.06.17（专家评审后修改版）五柳岛顶管沉井、顶管及加固工程施工方案.pdf",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "NOR",
+    "evidence_text": "2）顶管顶进工作井的后背墙应坚实、平整；"
+  },
+  {
+    "head": "）顶管顶进工作井、盾构始发工作井的后背墙",
+    "relation_cn": "规范要求",
+    "tail": "坚实、平整",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "NOR",
+    "evidence_text": "）顶管顶进工作井、盾构始发工作井的后背墙应坚实、平整；"
+  },
+  {
+    "head": "（5）顶管顶进",
+    "relation_cn": "工作井属性",
+    "tail": "盾构始发工作井的后背墙应坚实、平整",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "NOR",
+    "evidence_text": "（5）顶管顶进工作井、盾构始发工作井的后背墙应坚实、平整；"
+  },
+  {
+    "head": "）顶管顶进",
+    "relation_cn": "工作井属性",
+    "tail": "盾构始发工作井的后背墙应坚实、平整",
+    "source_file": "5.1联络线2穿越变电站顶管专项施工方案.doc",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "NOR",
+    "evidence_text": "）顶管顶进工作井、盾构始发工作井的后背墙应坚实、平整；"
+  },
+  {
+    "head": "（10）顶管施工贯通后管道的允许偏差",
+    "relation_cn": "规范要求",
+    "tail": "符合下表规定",
+    "source_file": "104穿越方案.docx",
+    "source_type": "Unknown",
+    "priority": "P3",
+    "category": "NOR",
+    "evidence_text": "（10）顶管施工贯通后管道的允许偏差应符合下表规定。"
+  },
+  {
+    "head": "（7）工作井施工的允许偏差",
+    "relation_cn": "规范要求",
+    "tail": "符合下表规定",
+    "source_file": "无影山中路供热工程兴济河顶管方案（盖章版）.pdf",
+    "source_type": "Unknown",
+    "priority": "P2",
+    "category": "NOR",
+    "evidence_text": "（7）工作井施工的允许偏差应符合下表规定。"
+  }
+]

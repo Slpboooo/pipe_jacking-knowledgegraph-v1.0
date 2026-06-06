@@ -1,0 +1,102 @@
+[
+  {
+    "relation_cn": "规范要求",
+    "count": 441
+  },
+  {
+    "relation_cn": "沉降值",
+    "count": 153
+  },
+  {
+    "relation_cn": "采用措施",
+    "count": 103
+  },
+  {
+    "relation_cn": "施工操作",
+    "count": 99
+  },
+  {
+    "relation_cn": "强制要求",
+    "count": 89
+  },
+  {
+    "relation_cn": "工作井属性",
+    "count": 70
+  },
+  {
+    "relation_cn": "穿越",
+    "count": 64
+  },
+  {
+    "relation_cn": "禁止",
+    "count": 62
+  },
+  {
+    "relation_cn": "接收井属性",
+    "count": 61
+  },
+  {
+    "relation_cn": "顶进长度",
+    "count": 58
+  },
+  {
+    "relation_cn": "严禁",
+    "count": 29
+  },
+  {
+    "relation_cn": "需要",
+    "count": 23
+  },
+  {
+    "relation_cn": "埋深",
+    "count": 19
+  },
+  {
+    "relation_cn": "覆土厚度",
+    "count": 17
+  },
+  {
+    "relation_cn": "邻近",
+    "count": 16
+  },
+  {
+    "relation_cn": "注浆压力",
+    "count": 12
+  },
+  {
+    "relation_cn": "报警值",
+    "count": 9
+  },
+  {
+    "relation_cn": "控制值",
+    "count": 9
+  },
+  {
+    "relation_cn": "设置",
+    "count": 8
+  },
+  {
+    "relation_cn": "顶进速度",
+    "count": 7
+  },
+  {
+    "relation_cn": "管径",
+    "count": 5
+  },
+  {
+    "relation_cn": "注浆量",
+    "count": 5
+  },
+  {
+    "relation_cn": "诱发风险",
+    "count": 4
+  },
+  {
+    "relation_cn": "净距",
+    "count": 2
+  },
+  {
+    "relation_cn": "存在风险",
+    "count": 1
+  }
+]
