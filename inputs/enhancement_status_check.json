@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-06-06T16:15:37.271881",
+  "checks": {
+    "entity_node_count": 2148,
+    "relates_to_count": 1366,
+    "alias_of_count": 2,
+    "belongs_to_count": 0,
+    "topic_node_count": 1,
+    "candidate_risk_chain_count": 0,
+    "v43_alias_of_count": 2,
+    "original_relates_to_stable": true,
+    "original_relates_to_expected": 1366,
+    "alias_has_reviewer_name": true,
+    "alias_has_review_time": true,
+    "alias_has_review_comment": true,
+    "alias_has_created_from": true,
+    "alias_pairs": [
+      {
+        "source": null,
+        "target": null
+      },
+      {
+        "source": null,
+        "target": null
+      }
+    ]
+  }
+}

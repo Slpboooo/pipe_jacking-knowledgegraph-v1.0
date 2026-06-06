@@ -1,0 +1,18 @@
+candidate_id,candidate_type,confidence,review_comment,review_decision,review_status,review_time,reviewer_name,skip_reason,source_entity,source_exists,suggested_relation,target_entity,target_exists,write_action,write_allowed
+V45-ALIAS-01,ALIAS_OF,HIGH,"实体不存在: source=False, target=True",REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,"实体不存在: source=False, target=True",工作坑,False,ALIAS_OF,工作井,True,NO_WRITE,False
+V45-ALIAS-02,ALIAS_OF,HIGH,"实体不存在: source=False, target=True",REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,"实体不存在: source=False, target=True",顶进井,False,ALIAS_OF,工作井,True,NO_WRITE,False
+V45-ALIAS-03,ALIAS_OF,HIGH,"实体不存在: source=False, target=False",REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,"实体不存在: source=False, target=False",接收坑,False,ALIAS_OF,接收井,False,NO_WRITE,False
+V45-ALIAS-04,ALIAS_OF,HIGH,"实体不存在: source=False, target=False",REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,"实体不存在: source=False, target=False",粉质粘土,False,ALIAS_OF,粉质黏土,False,NO_WRITE,False
+V45-ALIAS-05,ALIAS_OF,HIGH,"实体不存在: source=False, target=False",REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,"实体不存在: source=False, target=False",沉降观测,False,ALIAS_OF,沉降监测,False,NO_WRITE,False
+V45-ALIAS-06,ALIAS_OF,HIGH,"实体不存在: source=False, target=False",REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,"实体不存在: source=False, target=False",管线保护,False,ALIAS_OF,既有管线保护,False,NO_WRITE,False
+V45-BELONGS-01,BELONGS_TO,HIGH,BELONGS_TO 候选，实体存在，允许创建 Topic,APPROVE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,,工作井,True,BELONGS_TO,工作井,True,WRITE_BELONGS_TO,True
+V45-BELONGS-02,BELONGS_TO,HIGH,实体不存在: source=False,REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,实体不存在: source=False,接收井,False,BELONGS_TO,接收井,True,NO_WRITE,False
+V45-BELONGS-03,BELONGS_TO,HIGH,BELONGS_TO 候选，实体存在，允许创建 Topic,APPROVE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,,注浆,True,BELONGS_TO,注浆控制,True,WRITE_BELONGS_TO,True
+V45-BELONGS-04,BELONGS_TO,HIGH,BELONGS_TO 候选，实体存在，允许创建 Topic,APPROVE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,,补浆,True,BELONGS_TO,注浆控制,True,WRITE_BELONGS_TO,True
+V45-BELONGS-05,BELONGS_TO,HIGH,实体不存在: source=False,REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,实体不存在: source=False,沉降,False,BELONGS_TO,沉降监测,True,NO_WRITE,False
+V45-BELONGS-06,BELONGS_TO,HIGH,BELONGS_TO 候选，实体存在，允许创建 Topic,APPROVE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,,管线,True,BELONGS_TO,管线保护,True,WRITE_BELONGS_TO,True
+V45-BELONGS-07,BELONGS_TO,HIGH,实体不存在: source=False,REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,实体不存在: source=False,燃气管线,False,BELONGS_TO,管线保护,True,NO_WRITE,False
+V45-BELONGS-08,BELONGS_TO,HIGH,实体不存在: source=False,REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,实体不存在: source=False,粉砂层,False,BELONGS_TO,地层与水文,True,NO_WRITE,False
+V45-BELONGS-09,BELONGS_TO,HIGH,实体不存在: source=False,REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,实体不存在: source=False,地下水,False,BELONGS_TO,地层与水文,True,NO_WRITE,False
+V45-BELONGS-10,BELONGS_TO,HIGH,实体不存在: source=False,REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,实体不存在: source=False,规范要求,False,BELONGS_TO,规范约束,True,NO_WRITE,False
+V45-BELONGS-11,BELONGS_TO,HIGH,实体不存在: source=False,REQUIRE_MORE_EVIDENCE,PENDING,2026-06-06T16:22:37.493489,V4.5 Mock Reviewer,实体不存在: source=False,强制要求,False,BELONGS_TO,规范约束,True,NO_WRITE,False
