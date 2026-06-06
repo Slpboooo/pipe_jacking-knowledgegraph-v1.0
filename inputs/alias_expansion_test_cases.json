@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "ALIAS_TEST_001",
+    "query_keyword": "工作坑",
+    "expected_standard_entity": "工作井",
+    "task_type": "别名扩展查询",
+    "use_alias_expansion": true,
+    "description": "测试 '工作坑' 是否能通过 ALIAS_OF 扩展查询到 '工作井' 的关系"
+  },
+  {
+    "case_id": "ALIAS_TEST_002",
+    "query_keyword": "顶进井",
+    "expected_standard_entity": "工作井",
+    "task_type": "别名扩展查询",
+    "use_alias_expansion": true,
+    "description": "测试 '顶进井' 是否能通过 ALIAS_OF 扩展查询到 '工作井' 的关系"
+  },
+  {
+    "case_id": "ALIAS_TEST_003",
+    "query_keyword": "接收坑",
+    "expected_standard_entity": "接收井",
+    "task_type": "别名扩展查询",
+    "use_alias_expansion": true,
+    "description": "测试 '接收坑' 是否能通过 ALIAS_OF 扩展查询到 '接收井' 的关系"
+  },
+  {
+    "case_id": "ALIAS_TEST_004",
+    "query_keyword": "粉质粘土",
+    "expected_standard_entity": "粉质黏土",
+    "task_type": "别名扩展查询",
+    "use_alias_expansion": true,
+    "description": "测试 '粉质粘土' 是否能通过 ALIAS_OF 扩展查询到 '粉质黏土' 的关系"
+  },
+  {
+    "case_id": "ALIAS_TEST_005",
+    "query_keyword": "沉降观测",
+    "expected_standard_entity": "沉降监测",
+    "task_type": "别名扩展查询",
+    "use_alias_expansion": true,
+    "description": "测试 '沉降观测' 是否能通过 ALIAS_OF 扩展查询到 '沉降监测' 的关系"
+  },
+  {
+    "case_id": "ALIAS_TEST_006",
+    "query_keyword": "该顶管",
+    "expected_standard_entity": "顶管",
+    "task_type": "别名扩展查询",
+    "use_alias_expansion": true,
+    "description": "测试 '该顶管' 是否能通过 ALIAS_OF 扩展查询到 '顶管' 的关系"
+  }
+]

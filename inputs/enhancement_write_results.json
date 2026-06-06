@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-06-06T16:07:38.797160",
+  "total": 10,
+  "alias_of": [
+    {
+      "success": true,
+      "source": "该顶管",
+      "target": "顶管"
+    },
+    {
+      "success": true,
+      "source": "补浆",
+      "target": "注浆"
+    }
+  ],
+  "belongs_to": [],
+  "candidate_risk_chain": [],
+  "errors": [
+    {
+      "candidate": "V43-UNK-注浆",
+      "error": "Entity not found"
+    },
+    {
+      "candidate": "V43-UNK-补浆",
+      "error": "Entity not found"
+    },
+    {
+      "candidate": "V43-UNK-监测",
+      "error": "Entity not found"
+    },
+    {
+      "candidate": "V43-UNK-监测点",
+      "error": "Entity not found"
+    },
+    {
+      "candidate": "V43-UNK-工作井",
+      "error": "Entity not found"
+    },
+    {
+      "candidate": "V43-UNK-管线",
+      "error": "Entity not found"
+    },
+    {
+      "candidate": "V43-UNK-顶管",
+      "error": "Entity not found"
+    },
+    {
+      "candidate": "V43-UNK-顶进速度",
+      "error": "Entity not found"
+    }
+  ]
+}

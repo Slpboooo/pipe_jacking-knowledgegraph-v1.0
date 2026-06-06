@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-06-06T16:07:42.005648",
+  "checks": [
+    {
+      "name": "ALIAS_OF 新增数量",
+      "expected": ">= 0",
+      "actual": 2,
+      "status": "PASS"
+    },
+    {
+      "name": "BELONGS_TO 新增数量",
+      "expected": ">= 0",
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "Topic 节点数量",
+      "expected": ">= 0",
+      "actual": 1,
+      "status": "PASS"
+    },
+    {
+      "name": "CandidateRiskChain 新增数量",
+      "expected": ">= 0",
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "原始 RELATES_TO 数量（不应减少）",
+      "expected": ">= 1366",
+      "actual": 1366,
+      "status": "PASS"
+    },
+    {
+      "name": "ALIAS_OF 包含 reviewer_name",
+      "expected": "Not null",
+      "actual": "V4.3 Mock Reviewer",
+      "status": "PASS"
+    },
+    {
+      "name": "ALIAS_OF 包含 review_time",
+      "expected": "Not null",
+      "actual": "2026-06-06T16:07:33.713421",
+      "status": "PASS"
+    },
+    {
+      "name": "ALIAS_OF 包含 review_comment",
+      "expected": "Not null",
+      "actual": "VALID ALIAS_OF，建议写入",
+      "status": "PASS"
+    }
+  ]
+}
