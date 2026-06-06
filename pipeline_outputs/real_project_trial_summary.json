@@ -1,0 +1,9 @@
+{
+  "total": 5,
+  "success": 5,
+  "failed": 0,
+  "success_rate": 100.0,
+  "avg_evidence_coverage": 100.0,
+  "avg_source_coverage": 100.0,
+  "avg_priority_coverage": 100.0
+}

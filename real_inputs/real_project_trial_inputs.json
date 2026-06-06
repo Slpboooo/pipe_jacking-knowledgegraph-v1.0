@@ -1,0 +1,161 @@
+[
+  {
+    "project_id": "REAL_TRIAL_001",
+    "project_name": "粉砂层顶管穿越工程",
+    "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+    "design_stage": "初步设计",
+    "engineering_object": {
+      "project_type": "顶管穿越",
+      "pipeline_type": "钢筋混凝土管",
+      "pipe_diameter": "DN1200",
+      "penetration_length": "85m",
+      "working_shaft_size": "8m x 6m",
+      "receiving_shaft_size": "6m x 5m"
+    },
+    "geology": {
+      "soil_type": "粉砂层",
+      "groundwater_level": "较高，地下1.5m",
+      "geological_description": "土质为粉砂层，局部夹薄层粉土，弱透水性地层",
+      "bearing_capacity": "fk=120kPa"
+    },
+    "surrounding_environment": {
+      "road_condition": "普通公路，无重要管线",
+      "building_distance": "距既有建筑15m以上",
+      "river_distance": "无"
+    },
+    "design_parameters": {
+      "burial_depth": "6m",
+      "cover_depth": "5m",
+      "earth_pressure": "土压平衡"
+    },
+    "monitoring_focus": ["沉降监测", "位移监测"],
+    "user_question": "粉砂层顶管施工有哪些监测重点和风险控制措施？"
+  },
+  {
+    "project_id": "REAL_TRIAL_002",
+    "project_name": "顶管邻近燃气管线工程",
+    "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+    "design_stage": "施工图设计",
+    "engineering_object": {
+      "project_type": "顶管穿越",
+      "pipeline_type": "钢管",
+      "pipe_diameter": "DN800",
+      "penetration_length": "120m",
+      "working_shaft_size": "6m x 4m",
+      "receiving_shaft_size": "5m x 4m"
+    },
+    "geology": {
+      "soil_type": "粉质粘土",
+      "groundwater_level": "地下3m",
+      "geological_description": "土质为粉质粘土，可塑状态",
+      "bearing_capacity": "fk=150kPa"
+    },
+    "surrounding_environment": {
+      "road_condition": "城市道路",
+      "existing_pipelines": ["燃气管线 DN200 距顶管2.5m", "给水管线 DN300 距顶管5m"],
+      "building_distance": "距商业建筑8m"
+    },
+    "design_parameters": {
+      "burial_depth": "8m",
+      "cover_depth": "7m",
+      "earth_pressure": "土压平衡"
+    },
+    "monitoring_focus": ["管线保护监测", "沉降监测", "位移监测"],
+    "user_question": "顶管邻近燃气管线时有哪些保护措施和监测要求？"
+  },
+  {
+    "project_id": "REAL_TRIAL_003",
+    "project_name": "软土地层工作井支护工程",
+    "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+    "design_stage": "施工组织设计",
+    "engineering_object": {
+      "project_type": "工作井支护",
+      "shaft_size": "10m x 8m x 12m",
+      "support_type": "钢板桩加内支撑"
+    },
+    "geology": {
+      "soil_type": "淤泥质粘土",
+      "groundwater_level": "地下1m",
+      "geological_description": "软土地层，淤泥质粘土，高压缩性",
+      "bearing_capacity": "fk=60kPa"
+    },
+    "surrounding_environment": {
+      "road_condition": "城市主干道",
+      "building_distance": "距居民楼12m",
+      "traffic_load": "重载车辆"
+    },
+    "design_parameters": {
+      "excavation_depth": "12m",
+      "support_spacing": "3m",
+      "deformation_limit": "30mm"
+    },
+    "monitoring_focus": ["基坑变形监测", "周边地表沉降", "建筑物沉降"],
+    "user_question": "软土地层工作井支护需要关注哪些风险？有哪些监测要求？"
+  },
+  {
+    "project_id": "REAL_TRIAL_004",
+    "project_name": "顶管穿越河道工程",
+    "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+    "design_stage": "专项施工方案",
+    "engineering_object": {
+      "project_type": "顶管穿越河道",
+      "pipeline_type": "钢筋混凝土管",
+      "pipe_diameter": "DN1400",
+      "river_width": "45m",
+      "penetration_length": "180m"
+    },
+    "geology": {
+      "soil_type": "中粗砂",
+      "groundwater_level": "地下2m",
+      "geological_description": "河床以下为中粗砂层，透水性强",
+      "bearing_capacity": "fk=180kPa"
+    },
+    "surrounding_environment": {
+      "river_name": "清水河",
+      "river_depth": "3m",
+      "flood_level": "设计洪水位 32.5m",
+      "building_distance": "距堤防15m"
+    },
+    "design_parameters": {
+      "burial_depth": "8m",
+      "cover_depth": "5m",
+      "river_bed_protection": "需要"
+    },
+    "monitoring_focus": ["河床变形监测", "提防沉降监测", "顶管姿态监测"],
+    "user_question": "顶管穿越河道有哪些特殊风险？需要哪些监测和保障措施？"
+  },
+  {
+    "project_id": "REAL_TRIAL_005",
+    "project_name": "综合复杂工况顶管工程",
+    "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+    "design_stage": "施工组织设计",
+    "engineering_object": {
+      "project_type": "综合顶管穿越",
+      "pipeline_type": "钢筋混凝土管",
+      "pipe_diameter": "DN1650",
+      "penetration_length": "220m",
+      "working_shaft_size": "12m x 8m x 15m",
+      "receiving_shaft_size": "8m x 6m x 15m"
+    },
+    "geology": {
+      "soil_type": "粉砂夹粉土",
+      "groundwater_level": "地下2m",
+      "geological_description": "粉砂夹粉土层，局部有软弱夹层，地下水位较高",
+      "bearing_capacity": "fk=100kPa"
+    },
+    "surrounding_environment": {
+      "road_condition": "城市主干道，多辆车道",
+      "existing_pipelines": ["燃气 DN250", "给水 DN400", "污水 DN600", "电力电缆"],
+      "building_distance": "距商业楼6m",
+      "river_distance": "穿越小河浜"
+    },
+    "design_parameters": {
+      "burial_depth": "10m",
+      "cover_depth": "8.5m",
+      "earth_pressure": "土压平衡",
+      "slurry_pressure": "需要"
+    },
+    "monitoring_focus": ["沉降监测", "位移监测", "管线保护监测", "深层水平位移", "建筑物监测"],
+    "user_question": "综合复杂工况下，顶管施工需要全面考虑哪些风险？有哪些监测要点和保障措施？"
+  }
+]
