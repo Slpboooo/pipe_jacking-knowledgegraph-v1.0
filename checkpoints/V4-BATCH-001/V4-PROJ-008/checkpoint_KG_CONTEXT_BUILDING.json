@@ -1,0 +1,372 @@
+{
+  "batch_id": "V4-BATCH-001",
+  "project_id": "V4-PROJ-008",
+  "stage": "KG_CONTEXT_BUILDING",
+  "timestamp": "2026-06-06T14:41:17.953226",
+  "data": {
+    "kg_result": {
+      "project_id": "V4-PROJ-008",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "kg_context": {
+        "risk_context": [
+          {
+            "head": "粉砂层",
+            "relation": "诱发风险",
+            "tail": "涌水涌砂",
+            "priority": "P1",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理。",
+            "confidence": 0.92,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "城市道路",
+            "relation": "诱发风险",
+            "tail": "道路沉降",
+            "priority": "P2",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。",
+            "confidence": 0.85,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "软土地层",
+            "relation": "诱发风险",
+            "tail": "工作面失稳",
+            "priority": "P1",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "软土地层工作面易失稳，需加强支护和变形监测。",
+            "confidence": 0.9,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "地表沉降",
+            "relation": "诱发风险",
+            "tail": "地表沉降",
+            "priority": "P2",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "顶管施工过程中需对地表沉降进行监测，沉降报警值30mm，控制值20mm。",
+            "confidence": 0.91,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          }
+        ],
+        "measure_context": [
+          {
+            "head": "注浆加固",
+            "relation": "防止",
+            "tail": "涌水涌砂",
+            "priority": "P1",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "粉砂层应进行注浆加固，注浆压力控制在0.3-0.5MPa。",
+            "confidence": 0.9,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "监测",
+            "relation": "防止",
+            "tail": "沉降超限",
+            "priority": "P2",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "加密监测频率，及时反馈监测数据，报警值30mm。",
+            "confidence": 0.88,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          }
+        ],
+        "standard_constraint_context": [
+          {
+            "head": "沉降",
+            "relation": "控制值",
+            "tail": "20mm",
+            "priority": "P1",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "地表沉降控制值为20mm，报警值为30mm。",
+            "confidence": 0.95,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          }
+        ],
+        "monitoring_context": [
+          {
+            "head": "地表沉降",
+            "relation": "监测要求",
+            "tail": "频率1次/d",
+            "priority": "P2",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "顶管施工期间，地表沉降监测频率不低于1次/d。",
+            "confidence": 0.9,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          }
+        ],
+        "design_parameter_context": [
+          {
+            "head": "工作井深度",
+            "relation": "参数",
+            "tail": "待补充",
+            "priority": "P3",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "工作井深度需根据设计确定，图谱未提供明确数值。",
+            "confidence": 0.5,
+            "source_type": "simulation",
+            "is_candidate": true,
+            "need_review": true
+          }
+        ],
+        "evidence_context": [
+          {
+            "head": "粉砂层",
+            "relation": "诱发风险",
+            "tail": "涌水涌砂",
+            "priority": "P1",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理。",
+            "confidence": 0.92,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "城市道路",
+            "relation": "诱发风险",
+            "tail": "道路沉降",
+            "priority": "P2",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。",
+            "confidence": 0.85,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "软土地层",
+            "relation": "诱发风险",
+            "tail": "工作面失稳",
+            "priority": "P1",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "软土地层工作面易失稳，需加强支护和变形监测。",
+            "confidence": 0.9,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "地表沉降",
+            "relation": "诱发风险",
+            "tail": "地表沉降",
+            "priority": "P2",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "顶管施工过程中需对地表沉降进行监测，沉降报警值30mm，控制值20mm。",
+            "confidence": 0.91,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "注浆加固",
+            "relation": "防止",
+            "tail": "涌水涌砂",
+            "priority": "P1",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "粉砂层应进行注浆加固，注浆压力控制在0.3-0.5MPa。",
+            "confidence": 0.9,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "监测",
+            "relation": "防止",
+            "tail": "沉降超限",
+            "priority": "P2",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "加密监测频率，及时反馈监测数据，报警值30mm。",
+            "confidence": 0.88,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          }
+        ]
+      },
+      "priority_summary": {
+        "P1": 7,
+        "P2": 7,
+        "P3": 1,
+        "P4": 0
+      },
+      "candidate_items": [
+        {
+          "head": "工作井深度",
+          "relation": "参数",
+          "tail": "待补充",
+          "priority": "P3",
+          "source_file": "(离线批处理模拟数据)",
+          "evidence_text": "工作井深度需根据设计确定，图谱未提供明确数值。",
+          "confidence": 0.5,
+          "source_type": "simulation",
+          "is_candidate": true,
+          "need_review": true
+        }
+      ],
+      "limitations": [],
+      "prompt_ready_text": "【工程条件摘要】\n项目ID: V4-PROJ-008; 任务类型: COMPREHENSIVE_DESIGN_ASSISTANCE; 工程问题: 顶进过程中沉降监测数据接近报警值，需要分析风险，补全设计参数，给出应急措施、监测要求和规范依据？\n【P1/P2 高优先级知识】\n- [P1] 粉砂层 - 诱发风险 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理。\n- [P2] 城市道路 - 诱发风险 - 道路沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。\n- [P1] 软土地层 - 诱发风险 - 工作面失稳 | 来源: (离线批处理模拟数据) | 证据: 软土地层工作面易失稳，需加强支护和变形监测。\n- [P2] 地表沉降 - 诱发风险 - 地表沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管施工过程中需对地表沉降进行监测，沉降报警值30mm，控制值20mm。\n- [P1] 注浆加固 - 防止 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层应进行注浆加固，注浆压力控制在0.3-0.5MPa。\n- [P2] 监测 - 防止 - 沉降超限 | 来源: (离线批处理模拟数据) | 证据: 加密监测频率，及时反馈监测数据，报警值30mm。\n- [P1] 沉降 - 控制值 - 20mm | 来源: (离线批处理模拟数据) | 证据: 地表沉降控制值为20mm，报警值为30mm。\n- [P2] 地表沉降 - 监测要求 - 频率1次/d | 来源: (离线批处理模拟数据) | 证据: 顶管施工期间，地表沉降监测频率不低于1次/d。\n【设计约束】\n- [P1] 沉降 - 控制值 - 20mm | 来源: (离线批处理模拟数据) | 证据: 地表沉降控制值为20mm，报警值为30mm。\n【风险点】\n- [P1] 粉砂层 - 诱发风险 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理。\n- [P2] 城市道路 - 诱发风险 - 道路沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。\n- [P1] 软土地层 - 诱发风险 - 工作面失稳 | 来源: (离线批处理模拟数据) | 证据: 软土地层工作面易失稳，需加强支护和变形监测。\n- [P2] 地表沉降 - 诱发风险 - 地表沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管施工过程中需对地表沉降进行监测，沉降报警值30mm，控制值20mm。\n【控制措施】\n- [P1] 注浆加固 - 防止 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层应进行注浆加固，注浆压力控制在0.3-0.5MPa。\n- [P2] 监测 - 防止 - 沉降超限 | 来源: (离线批处理模拟数据) | 证据: 加密监测频率，及时反馈监测数据，报警值30mm。\n【监测要求】\n- [P2] 地表沉降 - 监测要求 - 频率1次/d | 来源: (离线批处理模拟数据) | 证据: 顶管施工期间，地表沉降监测频率不低于1次/d。\n【原文证据】\n- [P1] 粉砂层 - 诱发风险 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理。\n- [P2] 城市道路 - 诱发风险 - 道路沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。\n- [P1] 软土地层 - 诱发风险 - 工作面失稳 | 来源: (离线批处理模拟数据) | 证据: 软土地层工作面易失稳，需加强支护和变形监测。\n- [P2] 地表沉降 - 诱发风险 - 地表沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管施工过程中需对地表沉降进行监测，沉降报警值30mm，控制值20mm。\n- [P1] 注浆加固 - 防止 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层应进行注浆加固，注浆压力控制在0.3-0.5MPa。\n- [P2] 监测 - 防止 - 沉降超限 | 来源: (离线批处理模拟数据) | 证据: 加密监测频率，及时反馈监测数据，报警值30mm。\n【证据不足说明】\n无\n【候选知识】\n- [P3] 工作井深度 - 参数 - 待补充 | 来源: (离线批处理模拟数据) | 证据: 工作井深度需根据设计确定，图谱未提供明确数值。\n【人工复核项】\n- [P3] 工作井深度 - 参数 - 待补充 | 来源: (离线批处理模拟数据) | 证据: 工作井深度需根据设计确定，图谱未提供明确数值。\n【图谱未覆盖内容】\n若上述分项为空，则表示当前图谱未提供足够覆盖，不得由模型自行编造。",
+      "llm_context_package": {
+        "system_context": "你是顶管设计智能辅助系统中的知识增强模块，只能引用经知识图谱检索到的内容。",
+        "engineering_context": "项目ID: V4-PROJ-008; 任务类型: COMPREHENSIVE_DESIGN_ASSISTANCE; 工程问题: 顶进过程中沉降监测数据接近报警值，需要分析风险，补全设计参数，给出应急措施、监测要求和规范依据？",
+        "kg_verified_knowledge": "- [P1] 粉砂层 - 诱发风险 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理。\n- [P2] 城市道路 - 诱发风险 - 道路沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。\n- [P1] 软土地层 - 诱发风险 - 工作面失稳 | 来源: (离线批处理模拟数据) | 证据: 软土地层工作面易失稳，需加强支护和变形监测。\n- [P2] 地表沉降 - 诱发风险 - 地表沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管施工过程中需对地表沉降进行监测，沉降报警值30mm，控制值20mm。\n- [P1] 注浆加固 - 防止 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层应进行注浆加固，注浆压力控制在0.3-0.5MPa。\n- [P2] 监测 - 防止 - 沉降超限 | 来源: (离线批处理模拟数据) | 证据: 加密监测频率，及时反馈监测数据，报警值30mm。\n- [P1] 沉降 - 控制值 - 20mm | 来源: (离线批处理模拟数据) | 证据: 地表沉降控制值为20mm，报警值为30mm。\n- [P2] 地表沉降 - 监测要求 - 频率1次/d | 来源: (离线批处理模拟数据) | 证据: 顶管施工期间，地表沉降监测频率不低于1次/d。\n- [P1] 粉砂层 - 诱发风险 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理。\n- [P2] 城市道路 - 诱发风险 - 道路沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。\n- [P1] 软土地层 - 诱发风险 - 工作面失稳 | 来源: (离线批处理模拟数据) | 证据: 软土地层工作面易失稳，需加强支护和变形监测。\n- [P2] 地表沉降 - 诱发风险 - 地表沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管施工过程中需对地表沉降进行监测，沉降报警值30mm，控制值20mm。",
+        "candidate_knowledge": "- [P3] 工作井深度 - 参数 - 待补充 | 来源: (离线批处理模拟数据) | 证据: 工作井深度需根据设计确定，图谱未提供明确数值。",
+        "evidence_list": [
+          {
+            "head": "粉砂层",
+            "relation": "诱发风险",
+            "tail": "涌水涌砂",
+            "priority": "P1",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理。",
+            "confidence": 0.92,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "城市道路",
+            "relation": "诱发风险",
+            "tail": "道路沉降",
+            "priority": "P2",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。",
+            "confidence": 0.85,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "软土地层",
+            "relation": "诱发风险",
+            "tail": "工作面失稳",
+            "priority": "P1",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "软土地层工作面易失稳，需加强支护和变形监测。",
+            "confidence": 0.9,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "地表沉降",
+            "relation": "诱发风险",
+            "tail": "地表沉降",
+            "priority": "P2",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "顶管施工过程中需对地表沉降进行监测，沉降报警值30mm，控制值20mm。",
+            "confidence": 0.91,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "注浆加固",
+            "relation": "防止",
+            "tail": "涌水涌砂",
+            "priority": "P1",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "粉砂层应进行注浆加固，注浆压力控制在0.3-0.5MPa。",
+            "confidence": 0.9,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          },
+          {
+            "head": "监测",
+            "relation": "防止",
+            "tail": "沉降超限",
+            "priority": "P2",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "加密监测频率，及时反馈监测数据，报警值30mm。",
+            "confidence": 0.88,
+            "source_type": "simulation",
+            "is_candidate": false,
+            "need_review": false
+          }
+        ],
+        "human_review_required": [
+          {
+            "head": "工作井深度",
+            "relation": "参数",
+            "tail": "待补充",
+            "priority": "P3",
+            "source_file": "(离线批处理模拟数据)",
+            "evidence_text": "工作井深度需根据设计确定，图谱未提供明确数值。",
+            "confidence": 0.5,
+            "source_type": "simulation",
+            "is_candidate": true,
+            "need_review": true
+          }
+        ],
+        "prompt_ready_text": "【工程条件摘要】\n项目ID: V4-PROJ-008; 任务类型: COMPREHENSIVE_DESIGN_ASSISTANCE; 工程问题: 顶进过程中沉降监测数据接近报警值，需要分析风险，补全设计参数，给出应急措施、监测要求和规范依据？\n【P1/P2 高优先级知识】\n- [P1] 粉砂层 - 诱发风险 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理。\n- [P2] 城市道路 - 诱发风险 - 道路沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。\n- [P1] 软土地层 - 诱发风险 - 工作面失稳 | 来源: (离线批处理模拟数据) | 证据: 软土地层工作面易失稳，需加强支护和变形监测。\n- [P2] 地表沉降 - 诱发风险 - 地表沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管施工过程中需对地表沉降进行监测，沉降报警值30mm，控制值20mm。\n- [P1] 注浆加固 - 防止 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层应进行注浆加固，注浆压力控制在0.3-0.5MPa。\n- [P2] 监测 - 防止 - 沉降超限 | 来源: (离线批处理模拟数据) | 证据: 加密监测频率，及时反馈监测数据，报警值30mm。\n- [P1] 沉降 - 控制值 - 20mm | 来源: (离线批处理模拟数据) | 证据: 地表沉降控制值为20mm，报警值为30mm。\n- [P2] 地表沉降 - 监测要求 - 频率1次/d | 来源: (离线批处理模拟数据) | 证据: 顶管施工期间，地表沉降监测频率不低于1次/d。\n【设计约束】\n- [P1] 沉降 - 控制值 - 20mm | 来源: (离线批处理模拟数据) | 证据: 地表沉降控制值为20mm，报警值为30mm。\n【风险点】\n- [P1] 粉砂层 - 诱发风险 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理。\n- [P2] 城市道路 - 诱发风险 - 道路沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。\n- [P1] 软土地层 - 诱发风险 - 工作面失稳 | 来源: (离线批处理模拟数据) | 证据: 软土地层工作面易失稳，需加强支护和变形监测。\n- [P2] 地表沉降 - 诱发风险 - 地表沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管施工过程中需对地表沉降进行监测，沉降报警值30mm，控制值20mm。\n【控制措施】\n- [P1] 注浆加固 - 防止 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层应进行注浆加固，注浆压力控制在0.3-0.5MPa。\n- [P2] 监测 - 防止 - 沉降超限 | 来源: (离线批处理模拟数据) | 证据: 加密监测频率，及时反馈监测数据，报警值30mm。\n【监测要求】\n- [P2] 地表沉降 - 监测要求 - 频率1次/d | 来源: (离线批处理模拟数据) | 证据: 顶管施工期间，地表沉降监测频率不低于1次/d。\n【原文证据】\n- [P1] 粉砂层 - 诱发风险 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层地下水位较高，存在涌水涌砂风险，需注浆加固和降水处理。\n- [P2] 城市道路 - 诱发风险 - 道路沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管下穿城市主干道，存在道路沉降风险，需严格控制沉降值。\n- [P1] 软土地层 - 诱发风险 - 工作面失稳 | 来源: (离线批处理模拟数据) | 证据: 软土地层工作面易失稳，需加强支护和变形监测。\n- [P2] 地表沉降 - 诱发风险 - 地表沉降 | 来源: (离线批处理模拟数据) | 证据: 顶管施工过程中需对地表沉降进行监测，沉降报警值30mm，控制值20mm。\n- [P1] 注浆加固 - 防止 - 涌水涌砂 | 来源: (离线批处理模拟数据) | 证据: 粉砂层应进行注浆加固，注浆压力控制在0.3-0.5MPa。\n- [P2] 监测 - 防止 - 沉降超限 | 来源: (离线批处理模拟数据) | 证据: 加密监测频率，及时反馈监测数据，报警值30mm。\n【证据不足说明】\n无\n【候选知识】\n- [P3] 工作井深度 - 参数 - 待补充 | 来源: (离线批处理模拟数据) | 证据: 工作井深度需根据设计确定，图谱未提供明确数值。\n【人工复核项】\n- [P3] 工作井深度 - 参数 - 待补充 | 来源: (离线批处理模拟数据) | 证据: 工作井深度需根据设计确定，图谱未提供明确数值。\n【图谱未覆盖内容】\n若上述分项为空，则表示当前图谱未提供足够覆盖，不得由模型自行编造。"
+      },
+      "normalized_project_conditions": {
+        "project_id": "V4-PROJ-008",
+        "project_name": "顶进过程中出现沉降报警",
+        "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+        "design_stage": "施工监测",
+        "engineering_object": {
+          "pipe_section": "H1-H2段",
+          "working_shaft": "WS-08",
+          "receiving_shaft": "RS-08",
+          "pipe_diameter": "DN1400",
+          "pipe_material": "钢筋混凝土管",
+          "buried_depth": "9.0m",
+          "jacking_length": "110m",
+          "construction_method": "泥水平衡顶管"
+        },
+        "geology": {
+          "soil_layers": [
+            "素填土",
+            "粉砂",
+            "淤泥质粉质黏土"
+          ],
+          "special_soils": [
+            "粉砂层",
+            "软土"
+          ],
+          "groundwater": "高水位"
+        },
+        "surrounding_environment": {
+          "buildings": [
+            "住宅楼，距顶管轴线8m"
+          ],
+          "roads": [
+            "城市支路"
+          ],
+          "sensitive_objects": [
+            "住宅楼"
+          ]
+        },
+        "design_parameters": {
+          "settlement_limit": "20mm",
+          "alarm_value": "28mm"
+        },
+        "monitoring_focus": [
+          "地表沉降",
+          "建筑物沉降",
+          "变形监测"
+        ],
+        "user_question": "顶进过程中沉降监测数据接近报警值，需要分析风险，补全设计参数，给出应急措施、监测要求和规范依据？"
+      }
+    }
+  }
+}

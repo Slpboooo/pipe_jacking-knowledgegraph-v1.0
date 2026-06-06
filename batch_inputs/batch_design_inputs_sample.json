@@ -1,0 +1,348 @@
+{
+  "batch_id": "V4-BATCH-001",
+  "batch_name": "顶管工程综合设计辅助批处理测试批次",
+  "created_at": "2026-06-02T13:00:00Z",
+  "project_list": [
+    {
+      "project_id": "V4-PROJ-001",
+      "project_name": "顶管穿越粉砂层高水位",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "初步设计",
+      "engineering_object": {
+        "pipe_section": "A1-A2段",
+        "working_shaft": "WS-01",
+        "receiving_shaft": "RS-01",
+        "pipe_diameter": "DN1200",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "8.5m",
+        "cover_depth": "6.0m",
+        "jacking_length": "85m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["素填土", "粉砂", "粉质黏土", "细砂"],
+        "special_soils": ["粉砂层"],
+        "groundwater": "高水位，地下水位在地表下1.5m",
+        "confined_water": "中等承压",
+        "permeability": "中等渗透性"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": [],
+        "roads": [],
+        "bridges": [],
+        "rivers": [],
+        "sensitive_objects": []
+      },
+      "design_parameters": {
+        "settlement_limit": "20mm",
+        "alarm_value": "30mm"
+      },
+      "monitoring_focus": ["地表沉降", "地下水位", "工作面稳定"],
+      "user_question": "顶管穿越粉砂层，地下水位较高时，需要补全哪些设计参数，并关注哪些风险、措施、监测和规范要求？"
+    },
+    {
+      "project_id": "V4-PROJ-002",
+      "project_name": "顶管邻近既有燃气管线",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工图设计",
+      "engineering_object": {
+        "pipe_section": "B1-B2段",
+        "working_shaft": "WS-02",
+        "receiving_shaft": "RS-02",
+        "pipe_diameter": "DN1000",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "5.0m",
+        "jacking_length": "60m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["素填土", "黏土", "粉质黏土"],
+        "special_soils": [],
+        "groundwater": "中等水位"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": ["DN300燃气管线，距离设计管线上方2.0m"],
+        "roads": [],
+        "sensitive_objects": ["燃气管线"]
+      },
+      "design_parameters": {
+        "clear_distance": "1.5m"
+      },
+      "monitoring_focus": ["管线变形", "地表沉降", "燃气管线监测"],
+      "user_question": "顶管邻近既有燃气管线，需要补全哪些设计参数，关注哪些风险、措施、监测和规范要求？"
+    },
+    {
+      "project_id": "V4-PROJ-003",
+      "project_name": "顶管下穿城市主干道",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "初步设计",
+      "engineering_object": {
+        "pipe_section": "C1-C2段",
+        "working_shaft": "WS-03",
+        "receiving_shaft": "RS-03",
+        "pipe_diameter": "DN1800",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "10.0m",
+        "jacking_length": "120m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["素填土", "砂土", "粉砂", "中粗砂"],
+        "special_soils": ["粉砂层"],
+        "groundwater": "高水位"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": [],
+        "roads": ["城市主干道，车流量大"],
+        "sensitive_objects": ["城市道路"]
+      },
+      "design_parameters": {
+        "settlement_limit": "15mm",
+        "alarm_value": "25mm"
+      },
+      "monitoring_focus": ["地表沉降", "道路变形", "路面裂缝"],
+      "user_question": "顶管下穿城市主干道，需要补全哪些设计参数，关注哪些风险、措施、监测和规范要求？"
+    },
+    {
+      "project_id": "V4-PROJ-004",
+      "project_name": "工作井位于软土地层周边存在道路",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工图设计",
+      "engineering_object": {
+        "pipe_section": "D1-D2段",
+        "working_shaft": "WS-04",
+        "receiving_shaft": "RS-04",
+        "pipe_diameter": "DN1500",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "12.0m",
+        "jacking_length": "95m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["素填土", "淤泥质粉质黏土", "软塑粉质黏土", "砂土"],
+        "special_soils": ["软土", "淤泥质土"],
+        "groundwater": "高水位"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": [],
+        "roads": ["工作井距道路边线3m"],
+        "sensitive_objects": ["城市道路"]
+      },
+      "design_parameters": {
+        "support_type": "SMW工法桩"
+      },
+      "monitoring_focus": ["基坑变形", "地表沉降", "周边道路沉降"],
+      "user_question": "工作井位于软土地层，周边存在道路，需要补全哪些设计参数，关注哪些风险、措施、监测和规范要求？"
+    },
+    {
+      "project_id": "V4-PROJ-005",
+      "project_name": "接收井附近存在既有管线",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "初步设计",
+      "engineering_object": {
+        "pipe_section": "E1-E2段",
+        "working_shaft": "WS-05",
+        "receiving_shaft": "RS-05",
+        "pipe_diameter": "DN1200",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "7.0m",
+        "jacking_length": "70m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["素填土", "粉质黏土", "细砂"],
+        "special_soils": [],
+        "groundwater": "中等水位"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": ["给水管DN200", "污水管DN400", "电力电缆"],
+        "sensitive_objects": ["既有管线群"]
+      },
+      "design_parameters": {
+        "clear_distance": "1.0m"
+      },
+      "monitoring_focus": ["管线变形", "地表沉降", "管道沉降"],
+      "user_question": "接收井附近存在既有管线群，需要补全哪些设计参数，关注哪些风险、措施、监测和规范要求？"
+    },
+    {
+      "project_id": "V4-PROJ-006",
+      "project_name": "顶管穿越河道水体",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "初步设计",
+      "engineering_object": {
+        "pipe_section": "F1-F2段",
+        "working_shaft": "WS-06",
+        "receiving_shaft": "RS-06",
+        "pipe_diameter": "DN1600",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "14.0m",
+        "jacking_length": "150m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["素填土", "砂土", "粉砂", "中粗砂"],
+        "special_soils": ["粉砂层"],
+        "groundwater": "高水位",
+        "confined_water": "强承压水"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": [],
+        "roads": [],
+        "rivers": ["穿越XX河，河床宽35m，水深3m"],
+        "sensitive_objects": ["河道水体"]
+      },
+      "design_parameters": {
+        "settlement_limit": "20mm",
+        "alarm_value": "30mm"
+      },
+      "monitoring_focus": ["河床沉降", "水位变化", "工作面稳定", "涌水涌砂"],
+      "user_question": "顶管穿越河道，地下水位高，承压水强，需要补全哪些设计参数，关注哪些风险、措施、监测和规范要求？"
+    },
+    {
+      "project_id": "V4-PROJ-007",
+      "project_name": "管径DN1200覆土接近控制下限",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工图设计",
+      "engineering_object": {
+        "pipe_section": "G1-G2段",
+        "working_shaft": "WS-07",
+        "receiving_shaft": "RS-07",
+        "pipe_diameter": "DN1200",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "3.5m",
+        "cover_depth": "2.3m",
+        "jacking_length": "55m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["素填土", "黏土", "粉质黏土"],
+        "special_soils": [],
+        "groundwater": "低水位"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": [],
+        "roads": ["郊区道路"],
+        "sensitive_objects": []
+      },
+      "design_parameters": {
+        "cover_depth": "2.3m",
+        "alarm_value": "30mm"
+      },
+      "monitoring_focus": ["地表沉降", "管道变形", "覆土稳定性"],
+      "user_question": "管径DN1200，覆土厚度2.3m接近规范控制下限，需要补全哪些设计参数，关注哪些风险、措施、监测和规范要求？"
+    },
+    {
+      "project_id": "V4-PROJ-008",
+      "project_name": "顶进过程中出现沉降报警",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工监测",
+      "engineering_object": {
+        "pipe_section": "H1-H2段",
+        "working_shaft": "WS-08",
+        "receiving_shaft": "RS-08",
+        "pipe_diameter": "DN1400",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "9.0m",
+        "jacking_length": "110m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["素填土", "粉砂", "淤泥质粉质黏土"],
+        "special_soils": ["粉砂层", "软土"],
+        "groundwater": "高水位"
+      },
+      "surrounding_environment": {
+        "buildings": ["住宅楼，距顶管轴线8m"],
+        "pipelines": [],
+        "roads": ["城市支路"],
+        "sensitive_objects": ["住宅楼"]
+      },
+      "design_parameters": {
+        "settlement_limit": "20mm",
+        "alarm_value": "28mm"
+      },
+      "monitoring_focus": ["地表沉降", "建筑物沉降", "变形监测"],
+      "user_question": "顶进过程中沉降监测数据接近报警值，需要分析风险，补全设计参数，给出应急措施、监测要求和规范依据？"
+    },
+    {
+      "project_id": "V4-PROJ-009",
+      "project_name": "注浆压力顶进速度泥水压力联合控制",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "施工图设计",
+      "engineering_object": {
+        "pipe_section": "I1-I2段",
+        "working_shaft": "WS-09",
+        "receiving_shaft": "RS-09",
+        "pipe_diameter": "DN1500",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "11.0m",
+        "jacking_length": "130m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["素填土", "粉砂", "中粗砂", "砾砂"],
+        "special_soils": ["粉砂层"],
+        "groundwater": "高水位",
+        "permeability": "强渗透性"
+      },
+      "surrounding_environment": {
+        "buildings": [],
+        "pipelines": [],
+        "roads": ["主干道"],
+        "sensitive_objects": []
+      },
+      "design_parameters": {
+        "grouting_range": "管节外壁注浆",
+        "grouting_pressure": "待确定",
+        "mud_pressure": "待确定",
+        "jacking_speed": "待确定"
+      },
+      "monitoring_focus": ["泥水压力", "顶进速度", "注浆压力", "地面沉降"],
+      "user_question": "粉砂层高水位工况下，注浆压力、顶进速度、泥水压力需要联合控制，请补全设计参数并给出风险、措施、监测和规范要求？"
+    },
+    {
+      "project_id": "V4-PROJ-010",
+      "project_name": "综合工况粉砂层地下水与管线道路工作井支护",
+      "task_type": "COMPREHENSIVE_DESIGN_ASSISTANCE",
+      "design_stage": "初步设计",
+      "engineering_object": {
+        "pipe_section": "J1-J2段",
+        "working_shaft": "WS-10",
+        "receiving_shaft": "RS-10",
+        "pipe_diameter": "DN1800",
+        "pipe_material": "钢筋混凝土管",
+        "buried_depth": "12.5m",
+        "cover_depth": "7.0m",
+        "jacking_length": "145m",
+        "construction_method": "泥水平衡顶管"
+      },
+      "geology": {
+        "soil_layers": ["素填土", "粉砂", "粉质黏土", "中粗砂", "砾砂"],
+        "special_soils": ["粉砂层"],
+        "groundwater": "高水位",
+        "confined_water": "强承压水",
+        "permeability": "强渗透性"
+      },
+      "surrounding_environment": {
+        "buildings": ["商场建筑，距工作井5m"],
+        "pipelines": ["燃气管DN300", "给水管DN400"],
+        "roads": ["城市主干道"],
+        "sensitive_objects": ["商场", "燃气管线", "给水管线", "主干道"]
+      },
+      "design_parameters": {
+        "settlement_limit": "15mm",
+        "alarm_value": "25mm",
+        "support_type": "SMW工法桩+钢支撑"
+      },
+      "monitoring_focus": ["地表沉降", "建筑物沉降", "管线变形", "工作井变形", "涌水涌砂"],
+      "user_question": "综合工况：粉砂层+高地下水位+承压水+邻近商场+燃气和给水管线+下穿主干道+工作井SMW支护，请全面补全设计参数并给出风险、措施、监测和规范要求？"
+    }
+  ]
+}
