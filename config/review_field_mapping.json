@@ -1,0 +1,51 @@
+{
+  "review_status_map": {
+    "PENDING": "待审查",
+    "IN_REVIEW": "审查中",
+    "COMPLETED": "已完成",
+    "RETURNED": "退回",
+    "ARCHIVED": "归档"
+  },
+  "review_decision_map": {
+    "APPROVE": "通过",
+    "REJECT": "驳回",
+    "REVISE": "修订",
+    "KEEP_AS_CANDIDATE": "保留为候选",
+    "REQUIRE_MORE_EVIDENCE": "需补充证据",
+    "ESCALATE": "上报"
+  },
+  "evidence_status_map": {
+    "SUFFICIENT": "证据充分",
+    "INSUFFICIENT": "证据不足",
+    "CONFLICTING": "证据冲突",
+    "NOT_APPLICABLE": "不适用"
+  },
+  "final_status_map": {
+    "CONFIRMED": "已确认",
+    "REJECTED": "已驳回",
+    "CANDIDATE": "候选",
+    "NEED_REVISION": "需修订",
+    "NEED_MORE_EVIDENCE": "需补充证据"
+  },
+  "item_type_labels": {
+    "PARAMETER_COMPLETION": "设计参数补全",
+    "RISK_ANALYSIS": "风险分析",
+    "MEASURE_RECOMMENDATION": "措施推荐",
+    "MONITORING_REQUIREMENT": "监测要求",
+    "STANDARD_CONSTRAINT": "规范约束",
+    "CANDIDATE_RISK": "候选风险",
+    "LIMITATION": "局限性说明",
+    "EVIDENCE_INSUFFICIENT": "证据不足",
+    "NEED_HUMAN_JUDGEMENT": "需人工判断"
+  },
+  "reason_for_review_labels": {
+    "EVIDENCE_INSUFFICIENT": "证据不足",
+    "CANDIDATE_KNOWLEDGE": "候选知识",
+    "PARAMETER_MISSING": "参数缺失",
+    "HIGH_PRIORITY_P1": "高优先级P1",
+    "CONFLICTING_EVIDENCE": "证据冲突",
+    "LOW_CONFIDENCE": "置信度低",
+    "SAFETY_CRITICAL": "安全关键",
+    "MANUAL_CONFIRMATION_REQUIRED": "需人工确认"
+  }
+}

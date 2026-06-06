@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Human Review Input Schema",
+  "type": "object",
+  "required": ["review_case_id", "source_case_id", "case_name", "task_type", "review_items"],
+  "properties": {
+    "review_case_id": {"type": "string"},
+    "source_case_id": {"type": "string"},
+    "case_name": {"type": "string"},
+    "task_type": {"type": "string"},
+    "input_summary": {"type": "string"},
+    "review_items": {
+      "type": "array",
+      "items": {"$ref": "#/definitions/reviewItem"}
+    }
+  },
+  "definitions": {
+    "reviewItem": {
+      "type": "object",
+      "properties": {
+        "item_id": {"type": "string"},
+        "item_type": {
+          "type": "string",
+          "enum": [
+            "PARAMETER_COMPLETION",
+            "RISK_ANALYSIS",
+            "MEASURE_RECOMMENDATION",
+            "MONITORING_REQUIREMENT",
+            "STANDARD_CONSTRAINT",
+            "CANDIDATE_RISK",
+            "LIMITATION",
+            "EVIDENCE_INSUFFICIENT",
+            "NEED_HUMAN_JUDGEMENT"
+          ]
+        },
+        "content": {"type": "string"},
+        "evidence_text": {"type": "string"},
+        "source_file": {"type": "string"},
+        "priority": {"type": "string"},
+        "category": {"type": "string"},
+        "confidence": {},
+        "reason_for_review": {
+          "type": "string",
+          "enum": [
+            "EVIDENCE_INSUFFICIENT",
+            "CANDIDATE_KNOWLEDGE",
+            "PARAMETER_MISSING",
+            "HIGH_PRIORITY_P1",
+            "CONFLICTING_EVIDENCE",
+            "LOW_CONFIDENCE",
+            "SAFETY_CRITICAL",
+            "MANUAL_CONFIRMATION_REQUIRED"
+          ]
+        },
+        "original_status": {"type": "string"},
+        "suggested_action": {"type": "string"}
+      },
+      "required": ["item_id", "item_type", "content", "reason_for_review", "original_status"]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Human Review Output Schema",
+  "type": "object",
+  "required": ["review_case_id", "source_case_id", "review_status", "reviewer", "review_time", "review_results"],
+  "properties": {
+    "review_case_id": {"type": "string"},
+    "source_case_id": {"type": "string"},
+    "review_status": {
+      "type": "string",
+      "enum": ["PENDING", "IN_REVIEW", "COMPLETED", "RETURNED", "ARCHIVED"]
+    },
+    "reviewer": {
+      "type": "object",
+      "properties": {
+        "reviewer_id": {"type": "string"},
+        "reviewer_name": {"type": "string"},
+        "role": {"type": "string"}
+      }
+    },
+    "review_time": {"type": "string"},
+    "review_results": {
+      "type": "array",
+      "items": {"$ref": "#/definitions/reviewResult"}
+    },
+    "case_level_comment": {"type": "string"},
+    "case_final_decision": {"type": "string"}
+  },
+  "definitions": {
+    "reviewResult": {
+      "type": "object",
+      "properties": {
+        "item_id": {"type": "string"},
+        "review_decision": {
+          "type": "string",
+          "enum": ["APPROVE", "REJECT", "REVISE", "KEEP_AS_CANDIDATE", "REQUIRE_MORE_EVIDENCE", "ESCALATE"]
+        },
+        "review_comment": {"type": "string"},
+        "revised_content": {"type": "string"},
+        "evidence_status": {
+          "type": "string",
+          "enum": ["SUFFICIENT", "INSUFFICIENT", "CONFLICTING", "NOT_APPLICABLE"]
+        },
+        "need_kg_update": {"type": "boolean"},
+        "need_llm_context_update": {"type": "boolean"},
+        "need_design_parameter_update": {"type": "boolean"},
+        "risk_level_after_review": {"type": "string"},
+        "final_status": {
+          "type": "string",
+          "enum": ["CONFIRMED", "REJECTED", "CANDIDATE", "NEED_REVISION", "NEED_MORE_EVIDENCE"]
+        }
+      },
+      "required": ["item_id", "review_decision", "evidence_status", "final_status"]
+    }
+  }
+}
